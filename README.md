@@ -8,7 +8,7 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-11-28 08:27:58 UTC** · 📌 **250** open mobile jobs
+> 🕐 Last updated: **2026-11-28 20:35:49 UTC** · 📌 **250** open mobile jobs
 > · 🆕 = added in the last 7 days
 
 > 📊 By platform: **104** iOS · **86** Android · **3** iOS & Android · **1** Cross-platform · **56** Mobile
