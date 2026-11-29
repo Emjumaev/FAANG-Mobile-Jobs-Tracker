@@ -8,7 +8,7 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-11-28 20:35:49 UTC** · 📌 **250** open mobile jobs
+> 🕐 Last updated: **2026-11-29 07:59:42 UTC** · 📌 **250** open mobile jobs
 > · 🆕 = added in the last 7 days
 
 > 📊 By platform: **104** iOS · **86** Android · **3** iOS & Android · **1** Cross-platform · **56** Mobile
@@ -140,10 +140,10 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior iOS & macOS UI Engineer, Settings](https://jobs.apple.com/en-us/details/200696410/senior-ios-macos-ui-engineer-settings) 🆕 | iOS | Senior | Cupertino | 2026-11-21 | 2026-11-21 |
-| [IOS SPRINGBOARD ENGINEER- WALLPAPERS](https://jobs.apple.com/en-us/details/200696355/ios-springboard-engineer-wallpapers) 🆕 | iOS | Mid | San Diego | 2026-11-21 | 2026-11-21 |
-| [IOS SPRINGBOARD ENGINEER- LOCK SCREEN](https://jobs.apple.com/en-us/details/200696342/ios-springboard-engineer-lock-screen) 🆕 | iOS | Mid | Cupertino | 2026-11-20 | 2026-11-21 |
-| [IOS SOFTWARE ENGINEER - System Experience Widgets & Live Activities](https://jobs.apple.com/en-us/details/200696358/ios-software-engineer-system-experience-widgets-live-activities) 🆕 | iOS | Mid | Austin | 2026-11-20 | 2026-11-21 |
+| [Senior iOS & macOS UI Engineer, Settings](https://jobs.apple.com/en-us/details/200696410/senior-ios-macos-ui-engineer-settings) | iOS | Senior | Cupertino | 2026-11-21 | 2026-11-21 |
+| [IOS SPRINGBOARD ENGINEER- WALLPAPERS](https://jobs.apple.com/en-us/details/200696355/ios-springboard-engineer-wallpapers) | iOS | Mid | San Diego | 2026-11-21 | 2026-11-21 |
+| [IOS SPRINGBOARD ENGINEER- LOCK SCREEN](https://jobs.apple.com/en-us/details/200696342/ios-springboard-engineer-lock-screen) | iOS | Mid | Cupertino | 2026-11-20 | 2026-11-21 |
+| [IOS SOFTWARE ENGINEER - System Experience Widgets & Live Activities](https://jobs.apple.com/en-us/details/200696358/ios-software-engineer-system-experience-widgets-live-activities) | iOS | Mid | Austin | 2026-11-20 | 2026-11-21 |
 | [Software Development Engineer in Test, Security Server Application, Joint Mobile Engineering Team](https://jobs.apple.com/en-us/details/200695877/software-development-engineer-in-test-security-server-application-joint-mobile-engineering-team) | Mobile | Mid | Austin | 2026-11-19 | 2026-11-19 |
 | [Front End – iOS Developer – Retail Point of Sale, IS&T](https://jobs.apple.com/en-us/details/200695538/front-end-ios-developer-retail-point-of-sale-is-t) | iOS | Mid | Sunnyvale | 2026-11-19 | 2026-11-19 |
 | [Swift Software Engineer, Productivity Apps](https://jobs.apple.com/en-us/details/200694166/swift-software-engineer-productivity-apps) | iOS | Mid | Pittsburgh | 2026-11-18 | 2026-11-18 |
@@ -351,7 +351,7 @@ tech companies, scraped directly from each company's careers API every
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/2203967606897780) 🆕 | iOS | Mid | Tel Aviv, Israel | — | 2026-11-26 |
-| [Software Engineer - Android](https://www.metacareers.com/jobs/1407489568097442) 🆕 | Android | Mid | Menlo Park, CA | — | 2026-11-21 |
+| [Software Engineer - Android](https://www.metacareers.com/jobs/1407489568097442) | Android | Mid | Menlo Park, CA | — | 2026-11-21 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/1087742840660039) | iOS | Mid | San Francisco, CA | — | 2026-11-20 |
 | [iOS Engineer, WhatsApp](https://www.metacareers.com/jobs/29030081546642214) | iOS | Mid | Menlo Park, CA | — | 2026-11-19 |
 | [Android Engineer, WhatsApp](https://www.metacareers.com/jobs/980479324710261) | Android | Mid | Menlo Park, CA; Remote, US | — | 2026-11-19 |
