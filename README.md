@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-01 03:13:54 UTC** · 📌 **241** open mobile jobs
+> 🕐 Last updated: **2026-12-02 03:33:09 UTC** · 📌 **248** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **100** iOS · **85** Android · **3** iOS & Android · **1** Cross-platform · **52** Mobile
-> · By level: 3 Intern · 2 Entry · 97 Mid · 76 Senior · 45 Staff+ · 18 Manager
+> 📊 By platform: **104** iOS · **86** Android · **3** iOS & Android · **1** Cross-platform · **54** Mobile
+> · By level: 4 Intern · 2 Entry · 99 Mid · 78 Senior · 47 Staff+ · 18 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -22,12 +22,12 @@ tech companies, scraped directly from each company's careers API every
 |---|---|
 | [Adobe](#adobe) | 3 |
 | [Adyen](#adyen) | 3 |
-| [Affirm](#affirm) | 2 |
+| [Affirm](#affirm) | 4 |
 | [Airbnb](#airbnb) | 3 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 45 |
-| [Block](#block) | 2 |
+| [Apple](#apple) | 46 |
+| [Block](#block) | 5 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 6 |
 | [Cloudflare](#cloudflare) | 2 |
@@ -41,11 +41,11 @@ tech companies, scraped directly from each company's careers API every
 | [Epic Games](#epic-games) | 4 |
 | Figma | — |
 | GitHub | — |
-| [Google](#google) | 23 |
+| [Google](#google) | 22 |
 | [Instacart](#instacart) | 1 |
 | Intel | — |
 | [Lyft](#lyft) | 5 |
-| [Meta](#meta) | 13 |
+| [Meta](#meta) | 14 |
 | Microsoft | — |
 | MongoDB | — |
 | [Monzo](#monzo) | 2 |
@@ -60,7 +60,7 @@ tech companies, scraped directly from each company's careers API every
 | [Proton](#proton) | 8 |
 | [Reddit](#reddit) | 5 |
 | [Riot Games](#riot-games) | 1 |
-| [Robinhood](#robinhood) | 12 |
+| [Robinhood](#robinhood) | 13 |
 | Roblox | — |
 | [Salesforce](#salesforce) | 3 |
 | Scale AI | — |
@@ -101,6 +101,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Staff Software Engineer, Mobile (Card Experiences)](https://job-boards.greenhouse.io/affirm/jobs/8040271003) 🆕 | Mobile | Staff+ | Remote US | 2026-11-02 | 2026-12-02 |
+| [Staff Software Engineer, Mobile (Card Experiences)](https://job-boards.greenhouse.io/affirm/jobs/8040273003) 🆕 | Mobile | Staff+ | Remote Canada | 2026-11-02 | 2026-12-02 |
 | [Staff Software Engineer, Mobile (App Infrastructure)](https://job-boards.greenhouse.io/affirm/jobs/7829427003) | Mobile | Staff+ | Remote US | 2026-08-14 | 2026-10-02 |
 | [Staff Software Engineer, Mobile (App Infrastructure)](https://job-boards.greenhouse.io/affirm/jobs/7829429003) | Mobile | Staff+ | Remote Canada | 2026-08-14 | 2026-10-02 |
 
@@ -116,7 +118,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde) 🆕 | iOS & Android | Mid | Gurugram, Haryana, IND | 2026-11-24 | 2026-11-24 |
+| [Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde) | iOS & Android | Mid | Gurugram, Haryana, IND | 2026-11-24 | 2026-11-24 |
 | [Software Development Engineer, iOS](https://www.amazon.jobs/en/jobs/10595875/software-development-engineer-ios) | iOS | Mid | Newark, New Jersey, USA | 2026-11-05 | 2026-11-06 |
 | [Software Development Engineer, iOS](https://www.amazon.jobs/en/jobs/10575843/software-development-engineer-ios) | iOS | Mid | Newark, New Jersey, USA | 2026-10-14 | 2026-10-19 |
 | [Software Development Manager, Mobile App Foundations](https://www.amazon.jobs/en/jobs/10568011/software-development-manager-mobile-app-foundations) | Mobile | Manager | Seattle, Washington, USA | 2026-10-02 | 2026-10-14 |
@@ -137,6 +139,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [iOS Software Engineer - Video Applications](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) 🆕 | iOS | Mid | Cupertino | 2026-12-02 | 2026-12-02 |
+| [Senior Android Engineer](https://jobs.apple.com/en-us/details/200697152/senior-android-engineer) 🆕 | Android | Senior | Cupertino | 2026-12-01 | 2026-12-02 |
 | [Sr iOS Software Engineer, Creativity Apps](https://jobs.apple.com/en-us/details/200697093/sr-ios-software-engineer-creativity-apps) 🆕 | iOS | Senior | Vancouver | 2026-11-30 | 2026-12-01 |
 | [iOS Software Engineering Intern, Wallet & Apple Pay - London, UK](https://jobs.apple.com/en-us/details/200696753/ios-software-engineering-intern-wallet-apple-pay-london-uk) 🆕 | iOS | Intern | London | 2026-11-27 | 2026-12-01 |
 | [Senior iOS & macOS UI Engineer, Settings](https://jobs.apple.com/en-us/details/200696410/senior-ios-macos-ui-engineer-settings) | iOS | Senior | Cupertino | 2026-11-21 | 2026-11-21 |
@@ -157,7 +161,6 @@ tech companies, scraped directly from each company's careers API every
 | [Software Engineer, Swift Server Networking](https://jobs.apple.com/en-us/details/200673803/software-engineer-swift-server-networking) | iOS | Mid | London | 2026-11-02 | 2026-11-02 |
 | [Software Engineer - iOS Engineer - SpringBoard Multitasking - System Experience](https://jobs.apple.com/en-us/details/200692906/software-engineer-ios-engineer-springboard-multitasking-system-experience) | iOS | Mid | Cupertino | 2026-11-02 | 2026-11-02 |
 | [Senior iOS App Development Engineer - Services Special Project](https://jobs.apple.com/en-us/details/200692954/senior-ios-app-development-engineer-services-special-project) | iOS | Senior | Cupertino | 2026-11-02 | 2026-11-02 |
-| [Senior iOS App Development Engineer - Services Special Project](https://jobs.apple.com/en-us/details/200692779/senior-ios-app-development-engineer-services-special-project) | iOS | Senior | Cupertino | 2026-11-01 | 2026-11-01 |
 | [iOS Application Developer - Health Software](https://jobs.apple.com/en-us/details/200692096/ios-application-developer-health-software) | iOS | Mid | Sunnyvale | 2026-10-27 | 2026-10-27 |
 | [iOS Analytics Software Engineer - Video Applications](https://jobs.apple.com/en-us/details/200662789/ios-analytics-software-engineer-video-applications) | iOS | Mid | Boulder | 2026-10-26 | 2026-10-02 |
 | [Software Architect - iOS Devices](https://jobs.apple.com/en-us/details/200691192/software-architect-ios-devices) | iOS | Staff+ | Sunnyvale | 2026-10-23 | 2026-10-23 |
@@ -187,7 +190,10 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior iOS Software Engineer, Banking](http://block.xyz/careers/jobs/5498132008?gh_jid=5498132008) 🆕 | iOS | Senior | Bay Area, CA, United States of America | 2026-12-01 | 2026-12-02 |
+| [Senior iOS Software Engineer, Banking](http://block.xyz/careers/jobs/5498131008?gh_jid=5498131008) 🆕 | iOS | Senior | New York, NY, United States of America | 2026-12-01 | 2026-12-02 |
 | [Staff iOS Software Engineer, Bitcoin](http://block.xyz/careers/jobs/5373636008?gh_jid=5373636008) | iOS | Staff+ | Bay Area, CA, United States of America | 2026-10-06 | 2026-10-06 |
+| [Senior iOS Software Engineer, Banking](http://block.xyz/careers/jobs/5431394008?gh_jid=5431394008) 🆕 | iOS | Senior | Seattle, WA, United States of America | 2026-09-22 | 2026-12-02 |
 | [Staff iOS Software Engineer, Product Platform](http://block.xyz/careers/jobs/5423630008?gh_jid=5423630008) | iOS | Staff+ | Bay Area, CA, United States of America | 2026-09-14 | 2026-10-02 |
 
 ## Bloomberg
@@ -200,12 +206,12 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior IOS Engineer (Duo)](https://careers.cisco.com/global/en/job/2023299) | iOS | Senior | Ann Arbor, Michigan, United States of America | 2026-12-01 | 2026-10-02 |
 | [Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years](https://careers.cisco.com/global/en/job/2030090) 🆕 | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
 | [Software Engineer - L2 L3 forwarding, C / C++, IOS XR  8 to 10 years](https://careers.cisco.com/global/en/job/2030084) 🆕 | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
 | [Senior Software Engineer – Android Platform](https://careers.cisco.com/global/en/job/2027664) | Android | Senior | Galway, Ireland | 2026-11-19 | 2026-10-13 |
 | [Software Engineer- Software Test Engineer – IOS XR \| Python Automation \| L0/L1 Optical Testing 8 - 10 years](https://careers.cisco.com/global/en/job/2027016) | iOS | Mid | Bangalore, India | 2026-11-03 | 2026-11-03 |
 | [UI Desktop macOS and IOS Engineer Hybird](https://careers.cisco.com/global/en/job/2021020) | iOS | Mid | Research Triangle Park, North Carolina, United States of America; San Jose, California, United States of America | 2026-10-05 | 2026-10-06 |
-| [Senior IOS Engineer (Duo)](https://careers.cisco.com/global/en/job/2023299) | iOS | Senior | Ann Arbor, Michigan, United States of America | 2026-08-28 | 2026-10-02 |
 
 ## Cloudflare
 
@@ -302,10 +308,9 @@ tech companies, scraped directly from each company's careers API every
 | [Senior Software Engineer, Google Photos, Mobile (Android)](https://www.google.com/about/careers/applications/jobs/results/96775403879703238) 🆕 | Android | Senior | Mountain View, CA, USA | 2026-11-26 | 2026-11-26 |
 | [Senior Software Engineer, Android Trust](https://www.google.com/about/careers/applications/jobs/results/100581706976633542) 🆕 | Android | Senior | Singapore | 2026-11-25 | 2026-11-25 |
 | [Engineering Manager, Developer and Agent Experience, Android Velocity and Quality](https://www.google.com/about/careers/applications/jobs/results/77415546735207110) 🆕 | Android | Manager | Singapore | 2026-11-25 | 2026-11-25 |
-| [Staff Software Engineer, YouTube, Mobile Frameworks](https://www.google.com/about/careers/applications/jobs/results/95639625548079814) 🆕 | Mobile | Staff+ | San Bruno, CA, USA | 2026-11-24 | 2026-11-24 |
-| [Staff Software Engineer, Mobile (iOS)](https://www.google.com/about/careers/applications/jobs/results/119288402674623174) 🆕 | iOS | Staff+ | London, UK | 2026-11-23 | 2026-11-24 |
-| [Security Engineer Manager, Android Malware Analysis, Android Ecosystem](https://www.google.com/about/careers/applications/jobs/results/142178585497477830) 🆕 | Android | Manager | Bengaluru, Karnataka, India | 2026-11-23 | 2026-11-24 |
-| [Software Engineer III, Connectivity, Android microXR](https://www.google.com/about/careers/applications/jobs/results/111735487936242374) | Android | Senior | San Jose, CA, USA; Seattle, WA, USA | 2026-11-18 | 2026-11-18 |
+| [Staff Software Engineer, YouTube, Mobile Frameworks](https://www.google.com/about/careers/applications/jobs/results/95639625548079814) | Mobile | Staff+ | San Bruno, CA, USA | 2026-11-24 | 2026-11-24 |
+| [Staff Software Engineer, Mobile (iOS)](https://www.google.com/about/careers/applications/jobs/results/119288402674623174) | iOS | Staff+ | London, UK | 2026-11-23 | 2026-11-24 |
+| [Security Engineer Manager, Android Malware Analysis, Android Ecosystem](https://www.google.com/about/careers/applications/jobs/results/142178585497477830) | Android | Manager | Bengaluru, Karnataka, India | 2026-11-23 | 2026-11-24 |
 | [Mobile Technical Lead, RCS For Business](https://www.google.com/about/careers/applications/jobs/results/133967613049873094) | Mobile | Staff+ | Kraków, Poland | 2026-11-18 | 2026-11-18 |
 | [Staff Software Engineer, Android Laptop and Tablet System Software, Platform Inputs](https://www.google.com/about/careers/applications/jobs/results/123327042027430598) | Android | Staff+ | San Jose, CA, USA | 2026-11-12 | 2026-11-12 |
 | [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/87132880177636038) | Android | Senior | Durham, NC, USA; Raleigh, NC, USA | 2026-11-11 | 2026-11-11 |
@@ -340,6 +345,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineer, Android](https://www.metacareers.com/jobs/4230828043875586) 🆕 | Android | Mid | Seattle, WA | — | 2026-12-02 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/2203967606897780) 🆕 | iOS | Mid | Tel Aviv, Israel | — | 2026-11-26 |
 | [Software Engineer - Android](https://www.metacareers.com/jobs/1407489568097442) | Android | Mid | Menlo Park, CA | — | 2026-11-21 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/1087742840660039) | iOS | Mid | San Francisco, CA | — | 2026-11-20 |
@@ -350,7 +356,7 @@ tech companies, scraped directly from each company's careers API every
 | [WhatsApp - Software Engineer - Android](https://www.metacareers.com/jobs/1420264290310565) | Android | Mid | Bangalore, India | — | 2026-10-16 |
 | [Android Engineer (Technical Leadership), WhatsApp](https://www.metacareers.com/jobs/981723587621513) | Android | Mid | Bangalore, India | — | 2026-10-16 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/1203016587809246) | iOS | Mid | Bellevue, WA; Boston, MA; Burlingame, CA *(+7 more)* | — | 2026-10-02 |
-| [Software Engineer, Android](https://www.metacareers.com/jobs/1394915781774041) | Android | Mid | Bellevue, WA; Burlingame, CA; Menlo Park, CA *(+4 more)* | — | 2026-10-02 |
+| [Software Engineer, Android](https://www.metacareers.com/jobs/1394915781774041) | Android | Mid | Bellevue, WA; Burlingame, CA; Menlo Park, CA *(+3 more)* | — | 2026-10-02 |
 | [Software Engineer - iOS (Technical Leadership)](https://www.metacareers.com/jobs/1061795906099278) | iOS | Mid | Menlo Park, CA | — | 2026-10-02 |
 | [Software Engineer - Android (Technical Leadership)](https://www.metacareers.com/jobs/699608119727078) | Android | Mid | Burlingame, CA; Menlo Park, CA; New York, NY *(+4 more)* | — | 2026-10-02 |
 
@@ -428,10 +434,10 @@ tech companies, scraped directly from each company's careers API every
 | [Senior Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5049660101) 🆕 | Mobile | Senior | London, United Kingdom | 2026-11-26 | 2026-11-26 |
 | [Senior Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5049661101) 🆕 | Mobile | Senior | Barcelona, Spain | 2026-11-26 | 2026-11-26 |
 | [Senior Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5049662101) 🆕 | Mobile | Senior | Paris, France | 2026-11-26 | 2026-11-26 |
-| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5047490101) 🆕 | Mobile | Mid | London, United Kingdom | 2026-11-24 | 2026-11-24 |
-| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5047491101) 🆕 | Mobile | Mid | Barcelona, Spain | 2026-11-24 | 2026-11-24 |
-| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5047492101) 🆕 | Mobile | Mid | Paris, France | 2026-11-24 | 2026-11-24 |
-| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5044916101) 🆕 | Mobile | Mid | Geneva, Switzerland | 2026-11-23 | 2026-11-24 |
+| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5047490101) | Mobile | Mid | London, United Kingdom | 2026-11-24 | 2026-11-24 |
+| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5047491101) | Mobile | Mid | Barcelona, Spain | 2026-11-24 | 2026-11-24 |
+| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5047492101) | Mobile | Mid | Paris, France | 2026-11-24 | 2026-11-24 |
+| [Mobile Product Engineer](https://job-boards.eu.greenhouse.io/proton/jobs/5044916101) | Mobile | Mid | Geneva, Switzerland | 2026-11-23 | 2026-11-24 |
 
 ## Reddit
 
@@ -453,6 +459,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineering Intern, iOS (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) 🆕 | iOS | Intern | Menlo Park, CA | 2026-12-01 | 2026-12-02 |
 | [Senior Android Engineer, Event Contracts](https://boards.greenhouse.io/robinhood/jobs/8335168?t=gh_src=&gh_jid=8335168) | Android | Senior | New York, NY | 2026-10-29 | 2026-10-29 |
 | [Senior iOS Engineer, Crypto Trading](https://boards.greenhouse.io/robinhood/jobs/8319701?t=gh_src=&gh_jid=8319701) | iOS | Senior | Toronto, Canada | 2026-10-23 | 2026-10-24 |
 | [Senior iOS Engineer, Crypto Trading](https://boards.greenhouse.io/robinhood/jobs/8289388?t=gh_src=&gh_jid=8289388) | iOS | Senior | Menlo Park, CA; New York, NY | 2026-10-16 | 2026-10-16 |
@@ -535,7 +542,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Mobile Engineer, iOS - New Verticals EMEA](https://job-boards.greenhouse.io/wolt/jobs/8262171) 🆕 | iOS | Senior | Helsinki, Finland | 2026-11-23 | 2026-11-24 |
+| [Senior Mobile Engineer, iOS - New Verticals EMEA](https://job-boards.greenhouse.io/wolt/jobs/8262171) | iOS | Senior | Helsinki, Finland | 2026-11-23 | 2026-11-24 |
 
 
 ---
