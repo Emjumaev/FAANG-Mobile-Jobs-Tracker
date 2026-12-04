@@ -893,6 +893,21 @@
       "title": "SDE-II, AB Mobile",
       "url": "https://www.amazon.jobs/en/jobs/10601863/sde-ii-ab-mobile"
     },
+    "amazon:10607547": {
+      "active": true,
+      "category": "Android",
+      "company": "Amazon",
+      "external_id": "10607547",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "level": "Senior",
+      "locations": [
+        "Bengaluru, Karnataka, IND"
+      ],
+      "posted": "2026-11-18",
+      "title": "Sr. Software Development Engineer Android, On Road Transporter Experience, Last Mile Delivery Prdct&Tech",
+      "url": "https://www.amazon.jobs/en/jobs/10607547/sr-software-development-engineer-android-on-road-transporter-experience-last-mile-delivery-prdct-tech"
+    },
     "amazon:10612630": {
       "active": true,
       "category": "iOS & Android",
@@ -1467,7 +1482,7 @@
       "locations": [
         "Cupertino"
       ],
-      "posted": "2026-08-05",
+      "posted": "2026-12-04",
       "title": "iOS Developer Tools Engineer \u2013 Car Experience, Wireless Technologies & Ecosystems",
       "url": "https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems"
     },
@@ -2382,6 +2397,21 @@
       "posted": "2026-12-02",
       "title": "iOS Software Engineer - Video Applications",
       "url": "https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications"
+    },
+    "apple:200697874": {
+      "active": true,
+      "category": "iOS",
+      "company": "Apple",
+      "external_id": "200697874",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "level": "Manager",
+      "locations": [
+        "Cupertino"
+      ],
+      "posted": "2026-12-04",
+      "title": "iOS Software Engineering Manager (Clock App and System), Intelligent System Experience",
+      "url": "https://jobs.apple.com/en-us/details/200697874/ios-software-engineering-manager-clock-app-and-system-intelligent-system-experience"
     },
     "block:5373636008": {
       "active": false,
@@ -5768,8 +5798,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/95639625548079814"
     },
     "google:96308785747763910": {
-      "active": true,
+      "active": false,
       "category": "Mobile",
+      "closed": "2026-12-04",
       "company": "Google",
       "external_id": "96308785747763910",
       "first_seen": "2026-11-11",
@@ -6720,7 +6751,7 @@
       "last_seen": "2026-12-04",
       "level": "Mid",
       "locations": [
-        "Remote, United States"
+        "Connecticut - Remote,United States of America"
       ],
       "posted": "2026-10-30",
       "title": "Software Engineer 5 - Android (DVX Mobile Core)",
@@ -8898,5 +8929,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-04T08:12:24Z"
+  "updated_at": "2026-12-04T21:14:16Z"
 }

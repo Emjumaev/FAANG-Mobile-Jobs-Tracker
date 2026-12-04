@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-04 08:12:24 UTC** · 📌 **235** open mobile jobs
+> 🕐 Last updated: **2026-12-04 21:14:16 UTC** · 📌 **236** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **100** iOS · **79** Android · **3** iOS & Android · **53** Mobile
-> · By level: 3 Intern · 2 Entry · 97 Mid · 75 Senior · 42 Staff+ · 16 Manager
+> 📊 By platform: **101** iOS · **80** Android · **3** iOS & Android · **52** Mobile
+> · By level: 3 Intern · 2 Entry · 97 Mid · 75 Senior · 42 Staff+ · 17 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -24,9 +24,9 @@ tech companies, scraped directly from each company's careers API every
 | [Adyen](#adyen) | 3 |
 | [Affirm](#affirm) | 4 |
 | [Airbnb](#airbnb) | 4 |
-| [Amazon](#amazon) | 9 |
+| [Amazon](#amazon) | 10 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 44 |
+| [Apple](#apple) | 45 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 6 |
@@ -41,7 +41,7 @@ tech companies, scraped directly from each company's careers API every
 | [Epic Games](#epic-games) | 4 |
 | Figma | — |
 | GitHub | — |
-| [Google](#google) | 19 |
+| [Google](#google) | 18 |
 | [Instacart](#instacart) | 1 |
 | Intel | — |
 | [Lyft](#lyft) | 5 |
@@ -120,6 +120,7 @@ tech companies, scraped directly from each company's careers API every
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde) | iOS & Android | Mid | Gurugram, Haryana, IND | 2026-11-24 | 2026-11-24 |
+| [Sr. Software Development Engineer Android, On Road Transporter Experience, Last Mile Delivery Prdct&Tech](https://www.amazon.jobs/en/jobs/10607547/sr-software-development-engineer-android-on-road-transporter-experience-last-mile-delivery-prdct-tech) 🆕 | Android | Senior | Bengaluru, Karnataka, IND | 2026-11-18 | 2026-12-04 |
 | [Software Development Engineer, iOS](https://www.amazon.jobs/en/jobs/10595875/software-development-engineer-ios) | iOS | Mid | Newark, New Jersey, USA | 2026-11-05 | 2026-11-06 |
 | [Software Development Engineer, iOS](https://www.amazon.jobs/en/jobs/10575843/software-development-engineer-ios) | iOS | Mid | Newark, New Jersey, USA | 2026-10-14 | 2026-10-19 |
 | [Software Development Manager, Mobile App Foundations](https://www.amazon.jobs/en/jobs/10568011/software-development-manager-mobile-app-foundations) | Mobile | Manager | Seattle, Washington, USA | 2026-10-02 | 2026-10-14 |
@@ -140,6 +141,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [iOS Software Engineering Manager (Clock App and System), Intelligent System Experience](https://jobs.apple.com/en-us/details/200697874/ios-software-engineering-manager-clock-app-and-system-intelligent-system-experience) 🆕 | iOS | Manager | Cupertino | 2026-12-04 | 2026-12-04 |
+| [iOS Developer Tools Engineer – Car Experience, Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems) | iOS | Mid | Cupertino | 2026-12-04 | 2026-10-02 |
 | [Engineering Manager, Siri App (iOS and macOS)](https://jobs.apple.com/en-us/details/200686902/engineering-manager-siri-app-ios-and-macos) | iOS | Manager | Cupertino | 2026-12-03 | 2026-10-07 |
 | [iOS Software Engineer - Video Applications](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) 🆕 | iOS | Mid | Cupertino | 2026-12-02 | 2026-12-02 |
 | [Senior Android Engineer](https://jobs.apple.com/en-us/details/200697152/senior-android-engineer) 🆕 | Android | Senior | Cupertino | 2026-12-01 | 2026-12-02 |
@@ -178,7 +181,6 @@ tech companies, scraped directly from each company's careers API every
 | [iOS Full-Stack Software Engineer](https://jobs.apple.com/en-us/details/200680031/ios-full-stack-software-engineer) | iOS | Mid | Beijing | 2026-09-09 | 2026-10-02 |
 | [iOS Software Engineer- Location Technologies](https://jobs.apple.com/en-us/details/200682345/ios-software-engineer-location-technologies) | iOS | Mid | Herzliya | 2026-09-08 | 2026-10-02 |
 | [Sr iOS Software Engineer - Creative Apps](https://jobs.apple.com/en-us/details/200678780/sr-ios-software-engineer-creative-apps) | iOS | Senior | Vancouver | 2026-08-20 | 2026-10-02 |
-| [iOS Developer Tools Engineer – Car Experience, Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems) | iOS | Mid | Cupertino | 2026-08-05 | 2026-10-02 |
 | [Sr Software Engineer (Swift UI),  Employee Experience & Productivity](https://jobs.apple.com/en-us/details/200671390/sr-software-engineer-swift-ui-employee-experience-productivity) | iOS | Senior | Austin | 2026-07-31 | 2026-10-02 |
 | [UI Frameworks Engineer, macOS](https://jobs.apple.com/en-us/details/200672385/ui-frameworks-engineer-macos) | iOS | Mid | Cupertino | 2026-07-14 | 2026-10-02 |
 | [Software Engineer (Swift UI),  Employee Experience & Productivity](https://jobs.apple.com/en-us/details/200671398/software-engineer-swift-ui-employee-experience-productivity) | iOS | Mid | Austin | 2026-07-08 | 2026-10-02 |
@@ -310,7 +312,6 @@ tech companies, scraped directly from each company's careers API every
 | [Security Engineer Manager, Android Malware Analysis, Android Ecosystem](https://www.google.com/about/careers/applications/jobs/results/142178585497477830) | Android | Manager | Bengaluru, Karnataka, India | 2026-11-23 | 2026-11-24 |
 | [Mobile Technical Lead, RCS For Business](https://www.google.com/about/careers/applications/jobs/results/133967613049873094) | Mobile | Staff+ | Kraków, Poland | 2026-11-18 | 2026-11-18 |
 | [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/87132880177636038) | Android | Senior | Durham, NC, USA; Raleigh, NC, USA | 2026-11-11 | 2026-11-11 |
-| [Senior Software Engineer, Gemini Enterprise Mobile](https://www.google.com/about/careers/applications/jobs/results/96308785747763910) | Mobile | Senior | Warsaw, Poland | 2026-11-11 | 2026-11-11 |
 | [Staff Software Engineer, Mobile and On-Device Agentic AI, XR](https://www.google.com/about/careers/applications/jobs/results/79215657723273926) | Mobile | Staff+ | San Francisco, CA, USA; San Jose, CA, USA | 2026-11-10 | 2026-11-10 |
 | [Engineering Manager, Classroom Mobile Platform Team](https://www.google.com/about/careers/applications/jobs/results/126687241098404550) | Mobile | Manager | New York, NY, USA | 2026-10-22 | 2026-10-22 |
 | [Senior Software Engineer, iOS, Google Photos](https://www.google.com/about/careers/applications/jobs/results/136190139708646086) | iOS | Senior | Sydney NSW, Australia | 2026-10-16 | 2026-10-16 |
@@ -377,7 +378,7 @@ tech companies, scraped directly from each company's careers API every
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [Software Engineer in Test 5 - Android Player](https://explore.jobs.netflix.net/careers/job/790319386317) | Android | Mid | Los Gatos,California,United States of America | 2026-11-06 | 2026-11-07 |
-| [Software Engineer 5 - Android (DVX Mobile Core)](https://explore.jobs.netflix.net/careers/job/790319260802) | Android | Mid | Remote, United States | 2026-10-30 | 2026-11-03 |
+| [Software Engineer 5 - Android (DVX Mobile Core)](https://explore.jobs.netflix.net/careers/job/790319260802) | Android | Mid | Connecticut - Remote,United States of America | 2026-10-30 | 2026-11-03 |
 | [Engineering Manager - Android Player](https://explore.jobs.netflix.net/careers/job/790319241993) | Android | Manager | Los Gatos,California,United States of America | 2026-10-29 | 2026-11-06 |
 | [Software Engineer 5 - iOS](https://explore.jobs.netflix.net/careers/job/790318041034) | iOS | Mid | Remote, United States | 2026-08-21 | 2026-10-02 |
 | [Software Engineer 4 - Android](https://explore.jobs.netflix.net/careers/job/790318040862) | Android | Mid | Remote, United States | 2026-08-21 | 2026-10-02 |
