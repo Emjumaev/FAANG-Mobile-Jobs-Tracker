@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-04 21:14:16 UTC** · 📌 **236** open mobile jobs
+> 🕐 Last updated: **2026-12-05 08:27:24 UTC** · 📌 **234** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **101** iOS · **80** Android · **3** iOS & Android · **52** Mobile
-> · By level: 3 Intern · 2 Entry · 97 Mid · 75 Senior · 42 Staff+ · 17 Manager
+> 📊 By platform: **100** iOS · **79** Android · **3** iOS & Android · **52** Mobile
+> · By level: 3 Intern · 2 Entry · 95 Mid · 75 Senior · 42 Staff+ · 17 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -29,7 +29,7 @@ tech companies, scraped directly from each company's careers API every
 | [Apple](#apple) | 45 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
-| [Cisco](#cisco) | 6 |
+| [Cisco](#cisco) | 5 |
 | [Cloudflare](#cloudflare) | 2 |
 | [Coinbase](#coinbase) | 14 |
 | [Coupang](#coupang) | 11 |
@@ -44,7 +44,7 @@ tech companies, scraped directly from each company's careers API every
 | [Google](#google) | 18 |
 | [Instacart](#instacart) | 1 |
 | Intel | — |
-| [Lyft](#lyft) | 5 |
+| [Lyft](#lyft) | 4 |
 | [Meta](#meta) | 13 |
 | Microsoft | — |
 | MongoDB | — |
@@ -207,11 +207,10 @@ tech companies, scraped directly from each company's careers API every
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [Senior IOS Engineer (Duo)](https://careers.cisco.com/global/en/job/2023299) | iOS | Senior | Ann Arbor, Michigan, United States of America | 2026-12-01 | 2026-10-02 |
-| [Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years](https://careers.cisco.com/global/en/job/2030090) 🆕 | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
-| [Software Engineer - L2 L3 forwarding, C / C++, IOS XR  8 to 10 years](https://careers.cisco.com/global/en/job/2030084) 🆕 | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
+| [Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years](https://careers.cisco.com/global/en/job/2030090) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
+| [Software Engineer - L2 L3 forwarding, C / C++, IOS XR  8 to 10 years](https://careers.cisco.com/global/en/job/2030084) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
 | [Senior Software Engineer – Android Platform](https://careers.cisco.com/global/en/job/2027664) | Android | Senior | Galway, Ireland | 2026-11-19 | 2026-10-13 |
 | [Software Engineer- Software Test Engineer – IOS XR \| Python Automation \| L0/L1 Optical Testing 8 - 10 years](https://careers.cisco.com/global/en/job/2027016) | iOS | Mid | Bangalore, India | 2026-11-03 | 2026-11-03 |
-| [UI Desktop macOS and IOS Engineer Hybird](https://careers.cisco.com/global/en/job/2021020) | iOS | Mid | Research Triangle Park, North Carolina, United States of America; San Jose, California, United States of America | 2026-10-05 | 2026-10-06 |
 
 ## Cloudflare
 
@@ -303,7 +302,7 @@ tech companies, scraped directly from each company's careers API every
 | [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/76001870060888774) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-02 | 2026-12-03 |
 | [Software Engineer, Android Laptops and Tablets Camera](https://www.google.com/about/careers/applications/jobs/results/82694374000861894) 🆕 | Android | Mid | New Taipei, Banqiao District, New Taipei City, Taiwan | 2026-11-30 | 2026-12-01 |
 | [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/101128923391107782) 🆕 | Android | Senior | San Diego, CA, USA | 2026-11-30 | 2026-12-01 |
-| [Software Engineer lll, Android Velocity and Quality AI Agents](https://www.google.com/about/careers/applications/jobs/results/106571399648158406) 🆕 | Android | Mid | Singapore | 2026-11-27 | 2026-11-27 |
+| [Software Engineer lll, Android Velocity and Quality AI Agents](https://www.google.com/about/careers/applications/jobs/results/106571399648158406) | Android | Mid | Singapore | 2026-11-27 | 2026-11-27 |
 | [Senior Software Engineer, Google Photos, Mobile (Android)](https://www.google.com/about/careers/applications/jobs/results/96775403879703238) | Android | Senior | Mountain View, CA, USA | 2026-11-26 | 2026-11-26 |
 | [Senior Software Engineer, Android Trust](https://www.google.com/about/careers/applications/jobs/results/100581706976633542) | Android | Senior | Singapore | 2026-11-25 | 2026-11-25 |
 | [Engineering Manager, Developer and Agent Experience, Android Velocity and Quality](https://www.google.com/about/careers/applications/jobs/results/77415546735207110) | Android | Manager | Singapore | 2026-11-25 | 2026-11-25 |
@@ -331,7 +330,6 @@ tech companies, scraped directly from each company's careers API every
 |---|---|---|---|---|---|
 | [Développeur(se) Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8950105002?gh_jid=8950105002) | Android | Mid | Montreal, Canada | 2026-11-18 | 2026-11-18 |
 | [Android Software Developer, Lyft Urban Solutions](https://app.careerpuck.com/job-board/lyft/job/8950102002?gh_jid=8950102002) | Android | Mid | Montreal, Canada | 2026-11-18 | 2026-11-18 |
-| [Android Engineer, Luxury](https://app.careerpuck.com/job-board/lyft/job/8900188002?gh_jid=8900188002) | Android | Mid | Mexico City, Mexico | 2026-10-20 | 2026-10-21 |
 | [Ingénieur Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002) | Android | Mid | Montreal, Canada | 2026-08-28 | 2026-10-02 |
 | [Android Software Engineer, Lyft Urban Solutions](https://app.careerpuck.com/job-board/lyft/job/8743513002?gh_jid=8743513002) | Android | Mid | Montreal, Canada | 2026-08-28 | 2026-10-02 |
 
@@ -469,8 +467,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-11-17 | 2026-11-26 |
-| [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
+| [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-12 | 2026-10-02 |
 | [Senior Software Engineer, Android Accessibility](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer--Android-Accessibility_JR360335) | Android | Senior | 4 Locations | 2026-10-28 | 2026-10-02 |
 
 ## Snap
