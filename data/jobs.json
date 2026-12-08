@@ -1335,8 +1335,9 @@
       "url": "https://jobs.apple.com/en-us/details/200669203/profiling-tools-engineer-xcode-instruments-developer-experience"
     },
     "apple:200671390": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-08",
       "company": "Apple",
       "external_id": "200671390",
       "first_seen": "2026-10-02",
@@ -1971,6 +1972,21 @@
       "posted": "2026-10-14",
       "title": "Tech Lead Manager, iOS Shortcuts Actions - Proactive",
       "url": "https://jobs.apple.com/en-us/details/200689271/tech-lead-manager-ios-shortcuts-actions-proactive"
+    },
+    "apple:200690376": {
+      "active": true,
+      "category": "iOS",
+      "company": "Apple",
+      "external_id": "200690376",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "level": "Mid",
+      "locations": [
+        "London"
+      ],
+      "posted": "2026-10-20",
+      "title": "UI Frameworks Engineer, MacOS",
+      "url": "https://jobs.apple.com/en-us/details/200690376/ui-frameworks-engineer-macos"
     },
     "apple:200691192": {
       "active": true,
@@ -3046,8 +3062,9 @@
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8275812"
     },
     "coupang:8318669": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-08",
       "company": "Coupang",
       "external_id": "8318669",
       "first_seen": "2026-10-23",
@@ -4294,6 +4311,21 @@
       "title": "Software Engineer, Mobile (Android)",
       "url": "https://www.google.com/about/careers/applications/jobs/results/121355422526251718"
     },
+    "google:122434374950888134": {
+      "active": true,
+      "category": "Mobile",
+      "company": "Google",
+      "external_id": "122434374950888134",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "level": "Mid",
+      "locations": [
+        "Singapore"
+      ],
+      "posted": "2026-12-08",
+      "title": "Software Engineer, Business Mobile App, Payments",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/122434374950888134"
+    },
     "google:122437791865807558": {
       "active": false,
       "category": "Android",
@@ -4556,8 +4588,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/129286946147967686"
     },
     "google:129819530682606278": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-08",
       "company": "Google",
       "external_id": "129819530682606278",
       "first_seen": "2026-10-06",
@@ -6918,7 +6951,7 @@
         "San Francisco"
       ],
       "posted": "2026-09-24",
-      "title": "Mobile / Full Stack Staff & Software Engineer, Consumer Monetization",
+      "title": "Mobile Full-Stack Staff Software Engineer, Consumer Monetization",
       "url": "https://jobs.ashbyhq.com/openai/76c2a136-4e93-4e1a-bbdf-de4268498838"
     },
     "openai:775240dd-6d36-401a-acca-128df0459610": {
@@ -7701,6 +7734,21 @@
       "title": "Staff Software Engineer, iOS Platform",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8311209"
     },
+    "reddit:8318903": {
+      "active": true,
+      "category": "Android",
+      "company": "Reddit",
+      "external_id": "8318903",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "level": "Senior",
+      "locations": [
+        "Remote - United States"
+      ],
+      "posted": "2026-12-08",
+      "title": "Senior Android Engineer, Android Platform",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8318903"
+    },
     "riot-games:8225544": {
       "active": true,
       "category": "Mobile",
@@ -8089,7 +8137,7 @@
       "locations": [
         "5 Locations"
       ],
-      "posted": "2026-11-13",
+      "posted": "2026-11-12",
       "title": "Senior Staff Prototyping Engineer, iOS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1"
     },
@@ -8135,7 +8183,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -8990,8 +9038,9 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8200951"
     },
     "wolt:8262171": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-08",
       "company": "Wolt",
       "external_id": "8262171",
       "first_seen": "2026-11-24",
@@ -9005,5 +9054,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-08T02:38:14Z"
+  "updated_at": "2026-12-08T19:05:38Z"
 }
