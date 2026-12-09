@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-08 19:05:38 UTC** · 📌 **224** open mobile jobs
+> 🕐 Last updated: **2026-12-09 12:01:09 UTC** · 📌 **225** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **97** iOS · **77** Android · **3** iOS & Android · **47** Mobile
-> · By level: 3 Intern · 2 Entry · 97 Mid · 70 Senior · 37 Staff+ · 15 Manager
+> 📊 By platform: **97** iOS · **78** Android · **3** iOS & Android · **47** Mobile
+> · By level: 3 Intern · 2 Entry · 99 Mid · 69 Senior · 37 Staff+ · 15 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -26,7 +26,7 @@ tech companies, scraped directly from each company's careers API every
 | [Airbnb](#airbnb) | 4 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 45 |
+| [Apple](#apple) | 46 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 5 |
@@ -66,8 +66,8 @@ tech companies, scraped directly from each company's careers API every
 | Scale AI | — |
 | [Snap](#snap) | 4 |
 | [Snowflake](#snowflake) | 1 |
-| [Spotify](#spotify) | 1 |
-| [Stripe](#stripe) | 5 |
+| Spotify | — |
+| [Stripe](#stripe) | 6 |
 | [SumUp](#sumup) | 2 |
 | Tripadvisor | — |
 | Twitch | — |
@@ -140,6 +140,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [iOS Software Engineer, Health Research](https://jobs.apple.com/en-us/details/200698642/ios-software-engineer-health-research) 🆕 | iOS | Mid | Sunnyvale | 2026-12-09 | 2026-12-09 |
 | [Software Applications Engineer - User Interface iOS](https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios) 🆕 | iOS | Mid | Seattle | 2026-12-07 | 2026-12-08 |
 | [iOS Software Engineering Manager (Clock App and System), Intelligent System Experience](https://jobs.apple.com/en-us/details/200697874/ios-software-engineering-manager-clock-app-and-system-intelligent-system-experience) 🆕 | iOS | Manager | Cupertino | 2026-12-04 | 2026-12-04 |
 | [iOS Developer Tools Engineer – Car Experience, Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems) | iOS | Mid | Cupertino | 2026-12-04 | 2026-10-02 |
@@ -294,8 +295,8 @@ tech companies, scraped directly from each company's careers API every
 | [Software Engineer III, Mobile (Android), YouTube](https://www.google.com/about/careers/applications/jobs/results/129846217193464518) 🆕 | Android | Senior | San Bruno, CA, USA | 2026-12-07 | 2026-12-07 |
 | [Senior Director, Developer Relations, Android](https://www.google.com/about/careers/applications/jobs/results/115929389283058374) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-07 | 2026-12-08 |
 | [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/76001870060888774) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-02 | 2026-12-03 |
-| [Software Engineer, Android Laptops and Tablets Camera](https://www.google.com/about/careers/applications/jobs/results/82694374000861894) 🆕 | Android | Mid | New Taipei, Banqiao District, New Taipei City, Taiwan | 2026-11-30 | 2026-12-01 |
-| [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/101128923391107782) 🆕 | Android | Senior | San Diego, CA, USA | 2026-11-30 | 2026-12-01 |
+| [Software Engineer, Android Laptops and Tablets Camera](https://www.google.com/about/careers/applications/jobs/results/82694374000861894) | Android | Mid | New Taipei, Banqiao District, New Taipei City, Taiwan | 2026-11-30 | 2026-12-01 |
+| [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/101128923391107782) | Android | Senior | San Diego, CA, USA | 2026-11-30 | 2026-12-01 |
 | [Software Engineer lll, Android Velocity and Quality AI Agents](https://www.google.com/about/careers/applications/jobs/results/106571399648158406) | Android | Mid | Singapore | 2026-11-27 | 2026-11-27 |
 | [Senior Software Engineer, Google Photos, Mobile (Android)](https://www.google.com/about/careers/applications/jobs/results/96775403879703238) | Android | Senior | Mountain View, CA, USA | 2026-11-26 | 2026-11-26 |
 | [Senior Software Engineer, Android Trust](https://www.google.com/about/careers/applications/jobs/results/100581706976633542) | Android | Senior | Singapore | 2026-11-25 | 2026-11-25 |
@@ -478,16 +479,11 @@ tech companies, scraped directly from each company's careers API every
 |---|---|---|---|---|---|
 | [Software Engineer – Mobile Team](https://careers.snowflake.com/us/en/job/afc18d2f-3f05-424d-8225-0845c624d948) | Mobile | Mid | Menlo Park, California, United States | 2026-09-30 | 2026-10-02 |
 
-## Spotify
-
-| Role | Platform | Level | Location | Posted | First seen |
-|---|---|---|---|---|---|
-| [Senior C++/iOS Engineer, User Platform](https://www.lifeatspotify.com/jobs/senior-c-ios-engineer-user-platform) | iOS | Senior | London; Stockholm | — | 2026-10-02 |
-
 ## Stripe
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Android Engineer, Terminal, US](https://stripe.com/jobs/search?gh_jid=8465328) 🆕 | Android | Mid | San Francisco, Seattle | 2026-12-08 | 2026-12-09 |
 | [Staff Software Engineer, Mobile Development Productivity](https://stripe.com/jobs/search?gh_jid=8404115) | Mobile | Staff+ | na | 2026-11-19 | 2026-11-20 |
 | [iOS Engineer, Identity](https://stripe.com/jobs/search?gh_jid=8311082) | iOS | Mid | New York City, NY; San Francisco, CA; Seattle, WA | 2026-10-26 | 2026-10-26 |
 | [Android Engineer, Identity](https://stripe.com/jobs/search?gh_jid=8311069) | Android | Mid | New York City, NY; San Francisco, CA; Seattle, WA | 2026-10-26 | 2026-10-26 |
@@ -505,7 +501,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Android Engineer, Booking](https://careers.withwaymo.com/jobs?gh_jid=8373925) 🆕 | Android | Senior | Mountain View, CA, USA | 2026-11-30 | 2026-12-01 |
+| [Senior Android Engineer, Booking](https://careers.withwaymo.com/jobs?gh_jid=8373925) | Android | Senior | Mountain View, CA, USA | 2026-11-30 | 2026-12-01 |
 | [Senior Android Engineer, In-Car Experience](https://careers.withwaymo.com/jobs?gh_jid=7484282) | Android | Senior | Mountain View, CA, US; San Francisco, CA, US | 2025-12-26 | 2026-10-02 |
 | [Sr Software Engineer, Android Automotive](https://careers.withwaymo.com/jobs?gh_jid=7438665) | Android | Senior | Mountain View, California, USA | 2025-12-19 | 2026-10-02 |
 | [Senior Android Platform Engineer](https://careers.withwaymo.com/jobs?gh_jid=7382506) | Android | Senior | Mountain View, CA, USA; San Francisco, CA, USA | 2025-11-07 | 2026-10-02 |
