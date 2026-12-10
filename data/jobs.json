@@ -455,8 +455,9 @@
       "url": "https://careers.airbnb.com/positions/8406431?gh_jid=8406431"
     },
     "airbnb:8443252": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-10",
       "company": "Airbnb",
       "external_id": "8443252",
       "first_seen": "2026-12-04",
@@ -2294,6 +2295,21 @@
       "title": "Software Development Engineer in Test, Security Server Application, Joint Mobile Engineering Team",
       "url": "https://jobs.apple.com/en-us/details/200695877/software-development-engineer-in-test-security-server-application-joint-mobile-engineering-team"
     },
+    "apple:200695907": {
+      "active": true,
+      "category": "iOS",
+      "company": "Apple",
+      "external_id": "200695907",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "level": "Senior",
+      "locations": [
+        "Rellingen"
+      ],
+      "posted": "2026-12-10",
+      "title": "Senior macOS Engineer - Music Creation Apps",
+      "url": "https://jobs.apple.com/en-us/details/200695907/senior-macos-engineer-music-creation-apps"
+    },
     "apple:200696342": {
       "active": true,
       "category": "iOS",
@@ -2490,6 +2506,21 @@
       "posted": "2026-12-09",
       "title": "iOS Software Engineer Voice Input/Dictation, Siri Dictation",
       "url": "https://jobs.apple.com/en-us/details/200698868/ios-software-engineer-voice-input-dictation-siri-dictation"
+    },
+    "apple:200698930": {
+      "active": true,
+      "category": "iOS",
+      "company": "Apple",
+      "external_id": "200698930",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "level": "Mid",
+      "locations": [
+        "Sunnyvale"
+      ],
+      "posted": "2026-12-10",
+      "title": "AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software",
+      "url": "https://jobs.apple.com/en-us/details/200698930/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software"
     },
     "block:5373636008": {
       "active": false,
@@ -2753,6 +2784,36 @@
       "posted": "2026-11-27",
       "title": "Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years",
       "url": "https://careers.cisco.com/global/en/job/2030090"
+    },
+    "cisco:2032074": {
+      "active": true,
+      "category": "Mobile",
+      "company": "Cisco",
+      "external_id": "2032074",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "level": "Mid",
+      "locations": [
+        "Slovakia"
+      ],
+      "posted": "2026-12-10",
+      "title": "Software Engineer - Mobile",
+      "url": "https://careers.cisco.com/global/en/job/2032074"
+    },
+    "cisco:2032077": {
+      "active": true,
+      "category": "Mobile",
+      "company": "Cisco",
+      "external_id": "2032077",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "level": "Senior",
+      "locations": [
+        "Slovakia"
+      ],
+      "posted": "2026-12-10",
+      "title": "Senior Software Engineer - Mobile",
+      "url": "https://careers.cisco.com/global/en/job/2032077"
     },
     "cloudflare:8248635": {
       "active": true,
@@ -6286,7 +6347,7 @@
       "company": "Meta",
       "external_id": "1061795906099278",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Menlo Park, CA"
@@ -6333,7 +6394,7 @@
       "company": "Meta",
       "external_id": "1203016587809246",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Boston, MA",
@@ -6356,7 +6417,7 @@
       "company": "Meta",
       "external_id": "1394915781774041",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Bellevue, WA",
@@ -6390,7 +6451,7 @@
       "company": "Meta",
       "external_id": "1420264290310565",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Bangalore, India"
@@ -6405,7 +6466,7 @@
       "company": "Meta",
       "external_id": "1598332891844375",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Menlo Park, CA"
@@ -6420,7 +6481,7 @@
       "company": "Meta",
       "external_id": "1707885460952119",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Tel Aviv, Israel"
@@ -6435,7 +6496,7 @@
       "company": "Meta",
       "external_id": "1734756811407923",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Menlo Park, CA"
@@ -6443,6 +6504,21 @@
       "posted": null,
       "title": "Android Engineer (Technical Leadership), WhatsApp",
       "url": "https://www.metacareers.com/jobs/1734756811407923"
+    },
+    "meta:1773988763858457": {
+      "active": true,
+      "category": "Android",
+      "company": "Meta",
+      "external_id": "1773988763858457",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "level": "Mid",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "posted": null,
+      "title": "Software Engineer, Android",
+      "url": "https://www.metacareers.com/jobs/1773988763858457"
     },
     "meta:2189071041883117": {
       "active": false,
@@ -6464,7 +6540,7 @@
       "company": "Meta",
       "external_id": "2203967606897780",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Tel Aviv, Israel"
@@ -6527,7 +6603,7 @@
       "company": "Meta",
       "external_id": "29030081546642214",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Menlo Park, CA"
@@ -6603,7 +6679,7 @@
       "company": "Meta",
       "external_id": "4230828043875586",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Seattle, WA"
@@ -6618,7 +6694,7 @@
       "company": "Meta",
       "external_id": "699608119727078",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Burlingame, CA",
@@ -6639,7 +6715,7 @@
       "company": "Meta",
       "external_id": "964439272759912",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "London, UK"
@@ -6654,7 +6730,7 @@
       "company": "Meta",
       "external_id": "980479324710261",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Menlo Park, CA",
@@ -6670,7 +6746,7 @@
       "company": "Meta",
       "external_id": "981723587621513",
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Mid",
       "locations": [
         "Bangalore, India"
@@ -8249,7 +8325,7 @@
       "locations": [
         "5 Locations"
       ],
-      "posted": "2026-11-13",
+      "posted": "2026-11-12",
       "title": "Senior Staff Prototyping Engineer, iOS",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1"
     },
@@ -8296,7 +8372,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9168,13 +9244,13 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8200951"
     },
     "wolt:8262171": {
-      "active": false,
+      "active": true,
       "category": "iOS",
       "closed": "2026-12-08",
       "company": "Wolt",
       "external_id": "8262171",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "level": "Senior",
       "locations": [
         "Helsinki, Finland"
@@ -9184,5 +9260,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-10T03:40:50Z"
+  "updated_at": "2026-12-10T23:33:50Z"
 }

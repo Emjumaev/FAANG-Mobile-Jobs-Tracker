@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-10 03:40:50 UTC** · 📌 **227** open mobile jobs
+> 🕐 Last updated: **2026-12-10 23:33:50 UTC** · 📌 **232** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **98** iOS · **79** Android · **3** iOS & Android · **1** Cross-platform · **46** Mobile
-> · By level: 3 Intern · 2 Entry · 101 Mid · 68 Senior · 38 Staff+ · 15 Manager
+> 📊 By platform: **100** iOS · **80** Android · **3** iOS & Android · **1** Cross-platform · **48** Mobile
+> · By level: 3 Intern · 2 Entry · 104 Mid · 71 Senior · 37 Staff+ · 15 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -23,13 +23,13 @@ tech companies, scraped directly from each company's careers API every
 | [Adobe](#adobe) | 3 |
 | [Adyen](#adyen) | 3 |
 | [Affirm](#affirm) | 4 |
-| [Airbnb](#airbnb) | 4 |
+| [Airbnb](#airbnb) | 3 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 48 |
+| [Apple](#apple) | 50 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
-| [Cisco](#cisco) | 5 |
+| [Cisco](#cisco) | 7 |
 | [Cloudflare](#cloudflare) | 2 |
 | [Coinbase](#coinbase) | 11 |
 | [Coupang](#coupang) | 7 |
@@ -45,7 +45,7 @@ tech companies, scraped directly from each company's careers API every
 | [Instacart](#instacart) | 1 |
 | Intel | — |
 | [Lyft](#lyft) | 4 |
-| [Meta](#meta) | 14 |
+| [Meta](#meta) | 15 |
 | Microsoft | — |
 | MongoDB | — |
 | [Monzo](#monzo) | 2 |
@@ -72,7 +72,7 @@ tech companies, scraped directly from each company's careers API every
 | Tripadvisor | — |
 | Twitch | — |
 | [Waymo](#waymo) | 3 |
-| Wolt | — |
+| [Wolt](#wolt) | 1 |
 | ByteDance / TikTok | *joinbytedance.com's job-search API rejects requests that don't carry its in-browser client signature; needs a headless browser* |
 | LinkedIn | *careers site only links to linkedin.com/jobs, which is authwalled and prohibits scraping* |
 | Qualcomm | *Eightfold-hosted careers.qualcomm.com returns 403 to every non-browser client; needs a headless browser* |
@@ -110,7 +110,6 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Staff iOS Engineer, App Foundation](https://careers.airbnb.com/positions/8443252?gh_jid=8443252) 🆕 | iOS | Staff+ | Remote, USA | 2026-12-03 | 2026-12-04 |
 | [Staff Software Engineer, iOS Platform](https://careers.airbnb.com/positions/8262769?gh_jid=8262769) | iOS | Staff+ | United States | 2026-10-09 | 2026-10-09 |
 | [Senior Software Engineer, iOS Platform](https://careers.airbnb.com/positions/8262812?gh_jid=8262812) | iOS | Senior | United States | 2026-10-09 | 2026-10-09 |
 | [Senior Mobile Software Engineer, Quality Engineering](https://careers.airbnb.com/positions/7453190?gh_jid=7453190) | Mobile | Senior | Brazil - Remote | 2026-01-22 | 2026-10-02 |
@@ -140,6 +139,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior macOS Engineer - Music Creation Apps](https://jobs.apple.com/en-us/details/200695907/senior-macos-engineer-music-creation-apps) 🆕 | iOS | Senior | Rellingen | 2026-12-10 | 2026-12-10 |
+| [AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software](https://jobs.apple.com/en-us/details/200698930/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software) 🆕 | iOS | Mid | Sunnyvale | 2026-12-10 | 2026-12-10 |
 | [iOS Software Engineer, Health Research](https://jobs.apple.com/en-us/details/200698642/ios-software-engineer-health-research) 🆕 | iOS | Mid | Sunnyvale | 2026-12-09 | 2026-12-09 |
 | [iOS Software Engineer Voice Input/Dictation, Siri Dictation](https://jobs.apple.com/en-us/details/200698868/ios-software-engineer-voice-input-dictation-siri-dictation) 🆕 | iOS | Mid | Cupertino | 2026-12-09 | 2026-12-10 |
 | [Swift Software Engineer - Productivity Apps](https://jobs.apple.com/en-us/details/200698818/swift-software-engineer-productivity-apps) 🆕 | iOS | Mid | Vancouver | 2026-12-09 | 2026-12-10 |
@@ -208,6 +209,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032074) 🆕 | Mobile | Mid | Slovakia | 2026-12-10 | 2026-12-10 |
+| [Senior Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032077) 🆕 | Mobile | Senior | Slovakia | 2026-12-10 | 2026-12-10 |
 | [Senior IOS Engineer (Duo)](https://careers.cisco.com/global/en/job/2023299) | iOS | Senior | Ann Arbor, Michigan, United States of America | 2026-12-01 | 2026-10-02 |
 | [Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years](https://careers.cisco.com/global/en/job/2030090) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
 | [Software Engineer - L2 L3 forwarding, C / C++, IOS XR  8 to 10 years](https://careers.cisco.com/global/en/job/2030084) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
@@ -334,6 +337,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineer, Android](https://www.metacareers.com/jobs/1773988763858457) 🆕 | Android | Mid | Seattle, WA | — | 2026-12-10 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/1707885460952119) 🆕 | Android | Mid | Tel Aviv, Israel | — | 2026-12-08 |
 | [Software Engineer (Android)](https://www.metacareers.com/jobs/1598332891844375) 🆕 | Android | Mid | Menlo Park, CA | — | 2026-12-03 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/4230828043875586) | Android | Mid | Seattle, WA | — | 2026-12-02 |
@@ -464,8 +468,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
-| [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
+| [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-12 | 2026-10-02 |
 
 ## Snap
 
@@ -507,6 +511,12 @@ tech companies, scraped directly from each company's careers API every
 | [Senior Android Engineer, Booking](https://careers.withwaymo.com/jobs?gh_jid=8373925) | Android | Senior | Mountain View, CA, USA | 2026-11-30 | 2026-12-01 |
 | [Senior Android Engineer, In-Car Experience](https://careers.withwaymo.com/jobs?gh_jid=7484282) | Android | Senior | Mountain View, CA, US; San Francisco, CA, US | 2025-12-26 | 2026-10-02 |
 | [Sr Software Engineer, Android Automotive](https://careers.withwaymo.com/jobs?gh_jid=7438665) | Android | Senior | Mountain View, California, USA | 2025-12-19 | 2026-10-02 |
+
+## Wolt
+
+| Role | Platform | Level | Location | Posted | First seen |
+|---|---|---|---|---|---|
+| [Senior Mobile Engineer, iOS - New Verticals EMEA](https://job-boards.greenhouse.io/wolt/jobs/8262171) | iOS | Senior | Helsinki, Finland | 2026-11-23 | 2026-11-24 |
 
 
 ---
