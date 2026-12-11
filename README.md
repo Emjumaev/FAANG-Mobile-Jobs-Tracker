@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-10 23:33:50 UTC** · 📌 **232** open mobile jobs
+> 🕐 Last updated: **2026-12-11 15:48:02 UTC** · 📌 **231** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **100** iOS · **80** Android · **3** iOS & Android · **1** Cross-platform · **48** Mobile
-> · By level: 3 Intern · 2 Entry · 104 Mid · 71 Senior · 37 Staff+ · 15 Manager
+> 📊 By platform: **99** iOS · **80** Android · **3** iOS & Android · **1** Cross-platform · **48** Mobile
+> · By level: 3 Intern · 2 Entry · 104 Mid · 70 Senior · 37 Staff+ · 15 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -41,7 +41,7 @@ tech companies, scraped directly from each company's careers API every
 | [Epic Games](#epic-games) | 4 |
 | Figma | — |
 | GitHub | — |
-| [Google](#google) | 20 |
+| [Google](#google) | 19 |
 | [Instacart](#instacart) | 1 |
 | Intel | — |
 | [Lyft](#lyft) | 4 |
@@ -297,12 +297,12 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior Software Engineer, Android Formal Verification](https://www.google.com/about/careers/applications/jobs/results/108949809729020614) 🆕 | Android | Senior | Cambridge, MA, USA | 2026-12-11 | 2026-12-11 |
 | [Software Engineer III, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/124829042556707526) 🆕 | Android | Senior | Mountain View, CA, USA; Palo Alto, CA, USA; San Bruno, CA, USA *(+1 more)* | 2026-12-09 | 2026-12-10 |
 | [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/72580250004792006) 🆕 | Android | Senior | Mountain View, CA, USA; San Bruno, CA, USA; Sunnyvale, CA, USA | 2026-12-09 | 2026-12-10 |
 | [Software Engineer, Business Mobile App, Payments](https://www.google.com/about/careers/applications/jobs/results/122434374950888134) 🆕 | Mobile | Mid | Singapore | 2026-12-08 | 2026-12-08 |
-| [Software Engineer III, Mobile (Android), YouTube](https://www.google.com/about/careers/applications/jobs/results/129846217193464518) 🆕 | Android | Senior | San Bruno, CA, USA | 2026-12-07 | 2026-12-07 |
 | [Senior Director, Developer Relations, Android](https://www.google.com/about/careers/applications/jobs/results/115929389283058374) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-07 | 2026-12-08 |
-| [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/76001870060888774) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-02 | 2026-12-03 |
+| [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/76001870060888774) | Android | Manager | Mountain View, CA, USA | 2026-12-02 | 2026-12-03 |
 | [Software Engineer, Android Laptops and Tablets Camera](https://www.google.com/about/careers/applications/jobs/results/82694374000861894) | Android | Mid | New Taipei, Banqiao District, New Taipei City, Taiwan | 2026-11-30 | 2026-12-01 |
 | [Software Engineer lll, Android Velocity and Quality AI Agents](https://www.google.com/about/careers/applications/jobs/results/106571399648158406) | Android | Mid | Singapore | 2026-11-27 | 2026-11-27 |
 | [Senior Software Engineer, Google Photos, Mobile (Android)](https://www.google.com/about/careers/applications/jobs/results/96775403879703238) | Android | Senior | Mountain View, CA, USA | 2026-11-26 | 2026-11-26 |
@@ -315,7 +315,6 @@ tech companies, scraped directly from each company's careers API every
 | [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/87132880177636038) | Android | Senior | Durham, NC, USA; Raleigh, NC, USA | 2026-11-11 | 2026-11-11 |
 | [Staff Software Engineer, Mobile and On-Device Agentic AI, XR](https://www.google.com/about/careers/applications/jobs/results/79215657723273926) | Mobile | Staff+ | San Francisco, CA, USA; San Jose, CA, USA | 2026-11-10 | 2026-11-10 |
 | [Senior Software Engineer, iOS, Google Photos](https://www.google.com/about/careers/applications/jobs/results/136190139708646086) | iOS | Senior | Sydney NSW, Australia | 2026-10-16 | 2026-10-16 |
-| [Senior Software Engineer, iOS Graphics, YouTube](https://www.google.com/about/careers/applications/jobs/results/125735636333142726) | iOS | Senior | Mountain View, CA, USA | 2026-08-18 | 2026-10-02 |
 | [Mobile Software Engineer, Multiplatform, Early Careers](https://www.google.com/about/careers/applications/jobs/results/123365080841495238) | Mobile | Entry | Mexico City, CDMX, Mexico | 2025-12-17 | 2026-10-02 |
 
 ## Instacart
@@ -339,7 +338,7 @@ tech companies, scraped directly from each company's careers API every
 |---|---|---|---|---|---|
 | [Software Engineer, Android](https://www.metacareers.com/jobs/1773988763858457) 🆕 | Android | Mid | Seattle, WA | — | 2026-12-10 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/1707885460952119) 🆕 | Android | Mid | Tel Aviv, Israel | — | 2026-12-08 |
-| [Software Engineer (Android)](https://www.metacareers.com/jobs/1598332891844375) 🆕 | Android | Mid | Menlo Park, CA | — | 2026-12-03 |
+| [Software Engineer (Android)](https://www.metacareers.com/jobs/1598332891844375) | Android | Mid | Menlo Park, CA | — | 2026-12-03 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/4230828043875586) | Android | Mid | Seattle, WA | — | 2026-12-02 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/2203967606897780) | iOS | Mid | Tel Aviv, Israel | — | 2026-11-26 |
 | [iOS Engineer, WhatsApp](https://www.metacareers.com/jobs/29030081546642214) | iOS | Mid | Menlo Park, CA | — | 2026-11-19 |
