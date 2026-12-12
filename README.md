@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-11 15:48:02 UTC** · 📌 **231** open mobile jobs
+> 🕐 Last updated: **2026-12-12 09:59:18 UTC** · 📌 **229** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **99** iOS · **80** Android · **3** iOS & Android · **1** Cross-platform · **48** Mobile
-> · By level: 3 Intern · 2 Entry · 104 Mid · 70 Senior · 37 Staff+ · 15 Manager
+> 📊 By platform: **100** iOS · **78** Android · **3** iOS & Android · **1** Cross-platform · **47** Mobile
+> · By level: 3 Intern · 2 Entry · 103 Mid · 70 Senior · 37 Staff+ · 14 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -35,16 +35,16 @@ tech companies, scraped directly from each company's careers API every
 | [Coupang](#coupang) | 7 |
 | [Databricks](#databricks) | 1 |
 | [Deliveroo](#deliveroo) | 3 |
-| [DoorDash](#doordash) | 5 |
+| [DoorDash](#doordash) | 3 |
 | Dropbox | — |
 | [Duolingo](#duolingo) | 3 |
 | [Epic Games](#epic-games) | 4 |
 | Figma | — |
 | GitHub | — |
-| [Google](#google) | 19 |
+| [Google](#google) | 18 |
 | [Instacart](#instacart) | 1 |
 | Intel | — |
-| [Lyft](#lyft) | 4 |
+| [Lyft](#lyft) | 5 |
 | [Meta](#meta) | 15 |
 | Microsoft | — |
 | MongoDB | — |
@@ -119,7 +119,7 @@ tech companies, scraped directly from each company's careers API every
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [Software Development Engineer II- (Android/ios), Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10612630/software-development-engineer-ii-android-ios-last-mile-platform-services-sde) | iOS & Android | Mid | Gurugram, Haryana, IND | 2026-11-24 | 2026-11-24 |
-| [Sr. Software Development Engineer Android, On Road Transporter Experience, Last Mile Delivery Prdct&Tech](https://www.amazon.jobs/en/jobs/10607547/sr-software-development-engineer-android-on-road-transporter-experience-last-mile-delivery-prdct-tech) 🆕 | Android | Senior | Bengaluru, Karnataka, IND | 2026-11-18 | 2026-12-04 |
+| [Sr. Software Development Engineer Android, On Road Transporter Experience, Last Mile Delivery Prdct&Tech](https://www.amazon.jobs/en/jobs/10607547/sr-software-development-engineer-android-on-road-transporter-experience-last-mile-delivery-prdct-tech) | Android | Senior | Bengaluru, Karnataka, IND | 2026-11-18 | 2026-12-04 |
 | [Software Development Engineer, iOS](https://www.amazon.jobs/en/jobs/10595875/software-development-engineer-ios) | iOS | Mid | Newark, New Jersey, USA | 2026-11-05 | 2026-11-06 |
 | [Software Development Engineer, iOS](https://www.amazon.jobs/en/jobs/10575843/software-development-engineer-ios) | iOS | Mid | Newark, New Jersey, USA | 2026-10-14 | 2026-10-19 |
 | [Software Development Manager, Mobile App Foundations](https://www.amazon.jobs/en/jobs/10568011/software-development-manager-mobile-app-foundations) | Mobile | Manager | Seattle, Washington, USA | 2026-10-02 | 2026-10-14 |
@@ -145,7 +145,7 @@ tech companies, scraped directly from each company's careers API every
 | [iOS Software Engineer Voice Input/Dictation, Siri Dictation](https://jobs.apple.com/en-us/details/200698868/ios-software-engineer-voice-input-dictation-siri-dictation) 🆕 | iOS | Mid | Cupertino | 2026-12-09 | 2026-12-10 |
 | [Swift Software Engineer - Productivity Apps](https://jobs.apple.com/en-us/details/200698818/swift-software-engineer-productivity-apps) 🆕 | iOS | Mid | Vancouver | 2026-12-09 | 2026-12-10 |
 | [Software Applications Engineer - User Interface iOS](https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios) 🆕 | iOS | Mid | Seattle | 2026-12-07 | 2026-12-08 |
-| [iOS Software Engineering Manager (Clock App and System), Intelligent System Experience](https://jobs.apple.com/en-us/details/200697874/ios-software-engineering-manager-clock-app-and-system-intelligent-system-experience) 🆕 | iOS | Manager | Cupertino | 2026-12-04 | 2026-12-04 |
+| [iOS Software Engineering Manager (Clock App and System), Intelligent System Experience](https://jobs.apple.com/en-us/details/200697874/ios-software-engineering-manager-clock-app-and-system-intelligent-system-experience) | iOS | Manager | Cupertino | 2026-12-04 | 2026-12-04 |
 | [iOS Developer Tools Engineer – Car Experience, Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems) | iOS | Mid | Cupertino | 2026-12-04 | 2026-10-02 |
 | [Engineering Manager, Siri App (iOS and macOS)](https://jobs.apple.com/en-us/details/200686902/engineering-manager-siri-app-ios-and-macos) | iOS | Manager | Cupertino | 2026-12-03 | 2026-10-07 |
 | [iOS Software Engineer - Video Applications](https://jobs.apple.com/en-us/details/200697404/ios-software-engineer-video-applications) | iOS | Mid | Cupertino | 2026-12-02 | 2026-12-02 |
@@ -273,8 +273,6 @@ tech companies, scraped directly from each company's careers API every
 | [Software Engineering, Android (All Teams)](https://job-boards.greenhouse.io/doordashusa/jobs/8161616) | Android | Mid | New York City, NY; San Francisco, CA; Seattle, WA *(+1 more)* | 2026-10-13 | 2026-10-13 |
 | [Software Engineer, iOS](https://job-boards.greenhouse.io/doordashusa/jobs/8141072) | iOS | Mid | New York, NY; San Francisco, CA; Seattle, WA *(+1 more)* | 2026-10-13 | 2026-10-13 |
 | [Senior Software Engineer, iOS](https://job-boards.greenhouse.io/doordashusa/jobs/8139094) | iOS | Senior | San Francisco, CA; Sunnyvale, CA | 2026-10-13 | 2026-10-13 |
-| [Software Engineer - Developer Experience, Android](https://job-boards.greenhouse.io/doordashusa/jobs/8197854) | Android | Mid | Los Angeles, CA; New York, NY; San Francisco, CA *(+2 more)* | 2026-09-11 | 2026-10-02 |
-| [Engineering Manager, Mobile Developer Experience](https://job-boards.greenhouse.io/doordashusa/jobs/8119303) | Mobile | Manager | Los Angeles, CA; New York, New York; San Francisco, CA *(+2 more)* | 2026-08-10 | 2026-10-02 |
 
 ## Duolingo
 
@@ -312,7 +310,6 @@ tech companies, scraped directly from each company's careers API every
 | [Staff Software Engineer, Mobile (iOS)](https://www.google.com/about/careers/applications/jobs/results/119288402674623174) | iOS | Staff+ | London, UK | 2026-11-23 | 2026-11-24 |
 | [Security Engineer Manager, Android Malware Analysis, Android Ecosystem](https://www.google.com/about/careers/applications/jobs/results/142178585497477830) | Android | Manager | Bengaluru, Karnataka, India | 2026-11-23 | 2026-11-24 |
 | [Mobile Technical Lead, RCS For Business](https://www.google.com/about/careers/applications/jobs/results/133967613049873094) | Mobile | Staff+ | Kraków, Poland | 2026-11-18 | 2026-11-18 |
-| [Senior Software Engineer, Mobile, Android](https://www.google.com/about/careers/applications/jobs/results/87132880177636038) | Android | Senior | Durham, NC, USA; Raleigh, NC, USA | 2026-11-11 | 2026-11-11 |
 | [Staff Software Engineer, Mobile and On-Device Agentic AI, XR](https://www.google.com/about/careers/applications/jobs/results/79215657723273926) | Mobile | Staff+ | San Francisco, CA, USA; San Jose, CA, USA | 2026-11-10 | 2026-11-10 |
 | [Senior Software Engineer, iOS, Google Photos](https://www.google.com/about/careers/applications/jobs/results/136190139708646086) | iOS | Senior | Sydney NSW, Australia | 2026-10-16 | 2026-10-16 |
 | [Mobile Software Engineer, Multiplatform, Early Careers](https://www.google.com/about/careers/applications/jobs/results/123365080841495238) | Mobile | Entry | Mexico City, CDMX, Mexico | 2025-12-17 | 2026-10-02 |
@@ -327,6 +324,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior Software Engineer, iOS](https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002) 🆕 | iOS | Senior | Toronto, Canada | 2026-12-11 | 2026-12-12 |
 | [Développeur(se) Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8950105002?gh_jid=8950105002) | Android | Mid | Montreal, Canada | 2026-11-18 | 2026-11-18 |
 | [Android Software Developer, Lyft Urban Solutions](https://app.careerpuck.com/job-board/lyft/job/8950102002?gh_jid=8950102002) | Android | Mid | Montreal, Canada | 2026-11-18 | 2026-11-18 |
 | [Ingénieur Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002) | Android | Mid | Montreal, Canada | 2026-08-28 | 2026-10-02 |
