@@ -109,8 +109,9 @@
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8103468"
     },
     "adyen:8167155": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-13",
       "company": "Adyen",
       "external_id": "8167155",
       "first_seen": "2026-10-13",
@@ -137,6 +138,21 @@
       "posted": "2026-11-04",
       "title": "Staff Engineer - Mobile Payments & Terminal Experiences",
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8354657"
+    },
+    "adyen:8416499": {
+      "active": true,
+      "category": "Android",
+      "company": "Adyen",
+      "external_id": "8416499",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "level": "Manager",
+      "locations": [
+        "Amsterdam"
+      ],
+      "posted": "2026-12-13",
+      "title": "Engineering Manager - Android",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8416499"
     },
     "affirm:7663434003": {
       "active": false,
@@ -8422,7 +8438,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9310,5 +9326,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-13T04:56:52Z"
+  "updated_at": "2026-12-13T22:17:29Z"
 }
