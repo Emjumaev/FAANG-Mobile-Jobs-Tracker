@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-12 09:59:18 UTC** · 📌 **229** open mobile jobs
+> 🕐 Last updated: **2026-12-13 04:56:52 UTC** · 📌 **230** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **100** iOS · **78** Android · **3** iOS & Android · **1** Cross-platform · **47** Mobile
-> · By level: 3 Intern · 2 Entry · 103 Mid · 70 Senior · 37 Staff+ · 14 Manager
+> 📊 By platform: **101** iOS · **78** Android · **3** iOS & Android · **1** Cross-platform · **47** Mobile
+> · By level: 3 Intern · 2 Entry · 103 Mid · 71 Senior · 37 Staff+ · 14 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -26,7 +26,7 @@ tech companies, scraped directly from each company's careers API every
 | [Airbnb](#airbnb) | 3 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 50 |
+| [Apple](#apple) | 51 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 7 |
@@ -139,6 +139,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior iOS Engineer, Retail Demo Apps](https://jobs.apple.com/en-us/details/200699432/senior-ios-engineer-retail-demo-apps) 🆕 | iOS | Senior | Sunnyvale | 2026-12-12 | 2026-12-13 |
 | [Senior macOS Engineer - Music Creation Apps](https://jobs.apple.com/en-us/details/200695907/senior-macos-engineer-music-creation-apps) 🆕 | iOS | Senior | Rellingen | 2026-12-10 | 2026-12-10 |
 | [AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software](https://jobs.apple.com/en-us/details/200698930/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software) 🆕 | iOS | Mid | Sunnyvale | 2026-12-10 | 2026-12-10 |
 | [iOS Software Engineer, Health Research](https://jobs.apple.com/en-us/details/200698642/ios-software-engineer-health-research) 🆕 | iOS | Mid | Sunnyvale | 2026-12-09 | 2026-12-09 |
@@ -465,8 +466,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
-| [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-12 | 2026-10-02 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
+| [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
 
