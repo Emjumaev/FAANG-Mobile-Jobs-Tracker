@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-13 22:17:29 UTC** · 📌 **230** open mobile jobs
+> 🕐 Last updated: **2026-12-14 14:55:58 UTC** · 📌 **227** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **101** iOS · **78** Android · **3** iOS & Android · **1** Cross-platform · **47** Mobile
-> · By level: 3 Intern · 2 Entry · 103 Mid · 71 Senior · 37 Staff+ · 14 Manager
+> 📊 By platform: **98** iOS · **78** Android · **3** iOS & Android · **1** Cross-platform · **47** Mobile
+> · By level: 3 Intern · 2 Entry · 102 Mid · 69 Senior · 37 Staff+ · 14 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -26,7 +26,7 @@ tech companies, scraped directly from each company's careers API every
 | [Airbnb](#airbnb) | 3 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 51 |
+| [Apple](#apple) | 48 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 7 |
@@ -161,7 +161,6 @@ tech companies, scraped directly from each company's careers API every
 | [iOS Software Engineer - Video Applications](https://jobs.apple.com/en-us/details/200695213/ios-software-engineer-video-applications) | iOS | Mid | Vancouver | 2026-11-16 | 2026-11-16 |
 | [Sr. Swift Standard Libraries Engineer](https://jobs.apple.com/en-us/details/200695246/sr-swift-standard-libraries-engineer) | iOS | Senior | Cupertino | 2026-11-16 | 2026-11-16 |
 | [AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software](https://jobs.apple.com/en-us/details/200694936/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software) | iOS | Mid | Sunnyvale | 2026-11-13 | 2026-11-14 |
-| [Build Automation & iOS Engineer - Services Special Project](https://jobs.apple.com/en-us/details/200694227/build-automation-ios-engineer-services-special-project) | iOS | Mid | Cupertino | 2026-11-12 | 2026-11-13 |
 | [Software Development Engineer - iOS for Keyboard](https://jobs.apple.com/en-us/details/200694375/software-development-engineer-ios-for-keyboard) | iOS | Mid | Cupertino | 2026-11-10 | 2026-11-11 |
 | [iOS Engineer - Apple, Inc.](https://jobs.apple.com/en-us/details/200693049/ios-engineer-apple-inc) | iOS | Mid | Seattle | 2026-11-03 | 2026-11-04 |
 | [iOS Application Developer - Health Software](https://jobs.apple.com/en-us/details/200693053/ios-application-developer-health-software) | iOS | Mid | Sunnyvale | 2026-11-03 | 2026-11-03 |
@@ -176,8 +175,6 @@ tech companies, scraped directly from each company's careers API every
 | [iOS Software Engineer, Shortcuts Actions - Proactive](https://jobs.apple.com/en-us/details/200689259/ios-software-engineer-shortcuts-actions-proactive) | iOS | Mid | Seattle | 2026-10-14 | 2026-10-15 |
 | [UI and iOS Platform Software Engineer, Safari](https://jobs.apple.com/en-us/details/200671616/ui-and-ios-platform-software-engineer-safari) | iOS | Mid | Cupertino | 2026-10-09 | 2026-10-02 |
 | [Full-Stack/iOS Engineer (iOS + Backend) - iCloud Products](https://jobs.apple.com/en-us/details/200687574/full-stack-ios-engineer-ios-backend-icloud-products) | iOS | Mid | Austin | 2026-10-07 | 2026-10-07 |
-| [Senior iOS Engineer - Creativity Apps](https://jobs.apple.com/en-us/details/200685888/senior-ios-engineer-creativity-apps) | iOS | Senior | Berlin | 2026-10-06 | 2026-10-06 |
-| [Senior iOS Engineer - Creativity Apps](https://jobs.apple.com/en-us/details/200685890/senior-ios-engineer-creativity-apps) | iOS | Senior | Zurich | 2026-10-06 | 2026-10-06 |
 | [iOS SpringBoard Engineer - Graphic Wallpapers & Screensavers](https://jobs.apple.com/en-us/details/200674686/ios-springboard-engineer-graphic-wallpapers-screensavers) | iOS | Mid | Cupertino | 2026-10-01 | 2026-10-02 |
 | [Software Engineer, (iOS Applications)](https://jobs.apple.com/en-us/details/200685357/software-engineer-ios-applications) | iOS | Mid | Shanghai | 2026-09-23 | 2026-10-02 |
 | [UI Frameworks Engineer, Swift Platform Experience](https://jobs.apple.com/en-us/details/200685106/ui-frameworks-engineer-swift-platform-experience) | iOS | Mid | Cupertino | 2026-09-22 | 2026-10-02 |
