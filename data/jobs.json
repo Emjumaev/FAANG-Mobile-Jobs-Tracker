@@ -2482,8 +2482,9 @@
       "url": "https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios"
     },
     "apple:200698642": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-16",
       "company": "Apple",
       "external_id": "200698642",
       "first_seen": "2026-12-09",
@@ -5507,8 +5508,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/75791736906883782"
     },
     "google:76001870060888774": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-16",
       "company": "Google",
       "external_id": "76001870060888774",
       "first_seen": "2026-12-03",
@@ -6654,8 +6656,9 @@
       "url": "https://www.metacareers.com/jobs/2189071041883117"
     },
     "meta:2203967606897780": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-16",
       "company": "Meta",
       "external_id": "2203967606897780",
       "first_seen": "2026-11-26",
@@ -9518,5 +9521,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-16T08:53:26Z"
+  "updated_at": "2026-12-16T21:27:40Z"
 }
