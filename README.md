@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-17 06:37:46 UTC** · 📌 **214** open mobile jobs
+> 🕐 Last updated: **2026-12-17 13:49:03 UTC** · 📌 **214** open mobile jobs
 > · 🆕 = added in the last 7 days
 
 > 📊 By platform: **92** iOS · **72** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
-> · By level: 4 Intern · 2 Entry · 98 Mid · 60 Senior · 37 Staff+ · 13 Manager
+> · By level: 4 Intern · 2 Entry · 98 Mid · 59 Senior · 37 Staff+ · 14 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -290,12 +290,12 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Technical Lead Manager, Digital Wellbeing, Android](https://www.google.com/about/careers/applications/jobs/results/127773221163279046) 🆕 | Android | Manager | London, UK | 2026-12-17 | 2026-12-17 |
 | [Senior Software Engineer, Android Formal Verification](https://www.google.com/about/careers/applications/jobs/results/108949809729020614) 🆕 | Android | Senior | Cambridge, MA, USA | 2026-12-11 | 2026-12-11 |
 | [Software Engineer, Business Mobile App, Payments](https://www.google.com/about/careers/applications/jobs/results/122434374950888134) | Mobile | Mid | Singapore | 2026-12-08 | 2026-12-08 |
 | [Senior Director, Developer Relations, Android](https://www.google.com/about/careers/applications/jobs/results/115929389283058374) | Android | Manager | Mountain View, CA, USA | 2026-12-07 | 2026-12-08 |
 | [Software Engineer, Android Laptops and Tablets Camera](https://www.google.com/about/careers/applications/jobs/results/82694374000861894) | Android | Mid | New Taipei, Banqiao District, New Taipei City, Taiwan | 2026-11-30 | 2026-12-01 |
 | [Software Engineer lll, Android Velocity and Quality AI Agents](https://www.google.com/about/careers/applications/jobs/results/106571399648158406) | Android | Mid | Singapore | 2026-11-27 | 2026-11-27 |
-| [Senior Software Engineer, Google Photos, Mobile (Android)](https://www.google.com/about/careers/applications/jobs/results/96775403879703238) | Android | Senior | Mountain View, CA, USA | 2026-11-26 | 2026-11-26 |
 | [Senior Software Engineer, Android Trust](https://www.google.com/about/careers/applications/jobs/results/100581706976633542) | Android | Senior | Singapore | 2026-11-25 | 2026-11-25 |
 | [Engineering Manager, Developer and Agent Experience, Android Velocity and Quality](https://www.google.com/about/careers/applications/jobs/results/77415546735207110) | Android | Manager | Singapore | 2026-11-25 | 2026-11-25 |
 | [Staff Software Engineer, YouTube, Mobile Frameworks](https://www.google.com/about/careers/applications/jobs/results/95639625548079814) | Mobile | Staff+ | San Bruno, CA, USA | 2026-11-24 | 2026-11-24 |
@@ -440,7 +440,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap

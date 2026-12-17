@@ -4767,6 +4767,21 @@
       "title": "Engineering Manager, Classroom Mobile Platform Team",
       "url": "https://www.google.com/about/careers/applications/jobs/results/126687241098404550"
     },
+    "google:127773221163279046": {
+      "active": true,
+      "category": "Android",
+      "company": "Google",
+      "external_id": "127773221163279046",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "level": "Manager",
+      "locations": [
+        "London, UK"
+      ],
+      "posted": "2026-12-17",
+      "title": "Technical Lead Manager, Digital Wellbeing, Android",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/127773221163279046"
+    },
     "google:128311672891679430": {
       "active": false,
       "category": "Android",
@@ -6152,8 +6167,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/96308785747763910"
     },
     "google:96775403879703238": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-17",
       "company": "Google",
       "external_id": "96775403879703238",
       "first_seen": "2026-11-26",
@@ -8649,7 +8665,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9537,5 +9553,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-17T06:37:46Z"
+  "updated_at": "2026-12-17T13:49:03Z"
 }
