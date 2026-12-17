@@ -1321,8 +1321,9 @@
       "url": "https://jobs.apple.com/en-us/details/200668592/swift-software-engineer-employee-engagement-engineering"
     },
     "apple:200668788": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-17",
       "company": "Apple",
       "external_id": "200668788",
       "first_seen": "2026-10-20",
@@ -4768,8 +4769,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/126687241098404550"
     },
     "google:127773221163279046": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-17",
       "company": "Google",
       "external_id": "127773221163279046",
       "first_seen": "2026-12-17",
@@ -5014,8 +5016,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/133963718856712902"
     },
     "google:133967613049873094": {
-      "active": true,
+      "active": false,
       "category": "Mobile",
+      "closed": "2026-12-17",
       "company": "Google",
       "external_id": "133967613049873094",
       "first_seen": "2026-11-18",
@@ -5778,6 +5781,21 @@
       "posted": "2026-09-08",
       "title": "Mobile Technical Lead, RCS For Business",
       "url": "https://www.google.com/about/careers/applications/jobs/results/80738331272323782"
+    },
+    "google:81916439459439302": {
+      "active": true,
+      "category": "Android",
+      "company": "Google",
+      "external_id": "81916439459439302",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "level": "Manager",
+      "locations": [
+        "Mountain View, CA, USA"
+      ],
+      "posted": "2026-12-17",
+      "title": "Director, Engineering, Android Platform Programming Languages and Networking",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/81916439459439302"
     },
     "google:82694374000861894": {
       "active": true,
@@ -9389,13 +9407,13 @@
       "url": "https://job-boards.greenhouse.io/twitch/jobs/8784760002"
     },
     "waymo:7382506": {
-      "active": false,
+      "active": true,
       "category": "Android",
       "closed": "2026-12-10",
       "company": "Waymo",
       "external_id": "7382506",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-17",
       "level": "Senior",
       "locations": [
         "Mountain View, CA, USA",
@@ -9553,5 +9571,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-17T13:49:03Z"
+  "updated_at": "2026-12-17T22:36:56Z"
 }
