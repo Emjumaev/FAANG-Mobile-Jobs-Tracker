@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-16 21:27:40 UTC** · 📌 **214** open mobile jobs
+> 🕐 Last updated: **2026-12-17 06:37:46 UTC** · 📌 **214** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **93** iOS · **72** Android · **3** iOS & Android · **1** Cross-platform · **45** Mobile
-> · By level: 4 Intern · 2 Entry · 98 Mid · 61 Senior · 36 Staff+ · 13 Manager
+> 📊 By platform: **92** iOS · **72** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
+> · By level: 4 Intern · 2 Entry · 98 Mid · 60 Senior · 37 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -29,9 +29,9 @@ tech companies, scraped directly from each company's careers API every
 | [Apple](#apple) | 48 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
-| [Cisco](#cisco) | 6 |
+| [Cisco](#cisco) | 5 |
 | [Cloudflare](#cloudflare) | 2 |
-| [Coinbase](#coinbase) | 10 |
+| [Coinbase](#coinbase) | 11 |
 | [Coupang](#coupang) | 7 |
 | [Databricks](#databricks) | 1 |
 | [Deliveroo](#deliveroo) | 3 |
@@ -209,7 +209,6 @@ tech companies, scraped directly from each company's careers API every
 |---|---|---|---|---|---|
 | [Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032074) 🆕 | Mobile | Mid | Slovakia | 2026-12-10 | 2026-12-10 |
 | [Senior Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032077) 🆕 | Mobile | Senior | Slovakia | 2026-12-10 | 2026-12-10 |
-| [Senior IOS Engineer (Duo)](https://careers.cisco.com/global/en/job/2023299) | iOS | Senior | Ann Arbor, Michigan, United States of America | 2026-12-01 | 2026-10-02 |
 | [Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years](https://careers.cisco.com/global/en/job/2030090) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
 | [Software Engineer - L2 L3 forwarding, C / C++, IOS XR  8 to 10 years](https://careers.cisco.com/global/en/job/2030084) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
 | [Software Engineer- Software Test Engineer – IOS XR \| Python Automation \| L0/L1 Optical Testing 8 - 10 years](https://careers.cisco.com/global/en/job/2027016) | iOS | Mid | Bangalore, India | 2026-11-03 | 2026-11-03 |
@@ -225,6 +224,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Staff Software Engineer, Native Mobile (iOS/Android)](https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303) 🆕 | iOS & Android | Staff+ | Remote - USA | 2026-12-16 | 2026-12-17 |
 | [Senior Software Engineer, Native Mobile - International](https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028) | Mobile | Senior | Remote - Singapore | 2026-11-19 | 2026-11-19 |
 | [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850) | Mobile | Staff+ | Remote - USA | 2026-11-06 | 2026-11-06 |
 | [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446) | Mobile | Staff+ | Remote - Canada | 2026-11-06 | 2026-11-06 |
@@ -440,7 +440,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
@@ -462,7 +462,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Android Engineer, Terminal, US](https://stripe.com/jobs/search?gh_jid=8465328) 🆕 | Android | Mid | San Francisco, Seattle | 2026-12-08 | 2026-12-09 |
+| [Android Engineer, Terminal, US](https://stripe.com/jobs/search?gh_jid=8465328) | Android | Mid | San Francisco, Seattle | 2026-12-08 | 2026-12-09 |
 | [Staff Software Engineer, Mobile Development Productivity](https://stripe.com/jobs/search?gh_jid=8404115) | Mobile | Staff+ | na | 2026-11-19 | 2026-11-20 |
 | [iOS Engineer, Identity](https://stripe.com/jobs/search?gh_jid=8311082) | iOS | Mid | New York City, NY; San Francisco, CA; Seattle, WA | 2026-10-26 | 2026-10-26 |
 | [Android Engineer, Identity](https://stripe.com/jobs/search?gh_jid=8311069) | Android | Mid | New York City, NY; San Francisco, CA; Seattle, WA | 2026-10-26 | 2026-10-26 |
