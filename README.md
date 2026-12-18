@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-18 13:28:29 UTC** · 📌 **212** open mobile jobs
+> 🕐 Last updated: **2026-12-18 22:34:14 UTC** · 📌 **209** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **89** iOS · **74** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
-> · By level: 4 Intern · 1 Entry · 98 Mid · 57 Senior · 37 Staff+ · 15 Manager
+> 📊 By platform: **87** iOS · **73** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
+> · By level: 4 Intern · 1 Entry · 98 Mid · 55 Senior · 37 Staff+ · 14 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -21,12 +21,12 @@ tech companies, scraped directly from each company's careers API every
 | Company | Open mobile jobs |
 |---|---|
 | [Adobe](#adobe) | 3 |
-| [Adyen](#adyen) | 3 |
+| [Adyen](#adyen) | 2 |
 | [Affirm](#affirm) | 4 |
 | [Airbnb](#airbnb) | 3 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 46 |
+| [Apple](#apple) | 45 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 5 |
@@ -42,7 +42,7 @@ tech companies, scraped directly from each company's careers API every
 | Figma | — |
 | GitHub | — |
 | [Google](#google) | 15 |
-| [Instacart](#instacart) | 1 |
+| Instacart | — |
 | Intel | — |
 | [Lyft](#lyft) | 5 |
 | [Meta](#meta) | 14 |
@@ -93,7 +93,6 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Engineering Manager - Android](https://job-boards.greenhouse.io/adyen/jobs/8416499) 🆕 | Android | Manager | Amsterdam | 2026-12-13 | 2026-12-13 |
 | [Staff Engineer - Mobile Payments & Terminal Experiences](https://job-boards.greenhouse.io/adyen/jobs/8354657) | Mobile | Staff+ | Chicago | 2026-11-04 | 2026-11-05 |
 | [Mobile Staff Engineer - (Payments & Terminal Experiences)](https://job-boards.greenhouse.io/adyen/jobs/8103468) | Mobile | Staff+ | Chicago | 2026-08-24 | 2026-10-02 |
 
@@ -144,7 +143,6 @@ tech companies, scraped directly from each company's careers API every
 | [Senior iOS Engineer, Retail Demo Apps](https://jobs.apple.com/en-us/details/200699432/senior-ios-engineer-retail-demo-apps) 🆕 | iOS | Senior | Sunnyvale | 2026-12-12 | 2026-12-13 |
 | [Senior macOS Engineer - Music Creation Apps](https://jobs.apple.com/en-us/details/200695907/senior-macos-engineer-music-creation-apps) | iOS | Senior | Rellingen | 2026-12-10 | 2026-12-10 |
 | [AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software](https://jobs.apple.com/en-us/details/200698930/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software) | iOS | Mid | Sunnyvale | 2026-12-10 | 2026-12-10 |
-| [iOS Software Engineer Voice Input/Dictation, Siri Dictation](https://jobs.apple.com/en-us/details/200698868/ios-software-engineer-voice-input-dictation-siri-dictation) | iOS | Mid | Cupertino | 2026-12-09 | 2026-12-10 |
 | [Swift Software Engineer - Productivity Apps](https://jobs.apple.com/en-us/details/200698818/swift-software-engineer-productivity-apps) | iOS | Mid | Vancouver | 2026-12-09 | 2026-12-10 |
 | [Software Applications Engineer - User Interface iOS](https://jobs.apple.com/en-us/details/200698207/software-applications-engineer-user-interface-ios) | iOS | Mid | Seattle | 2026-12-07 | 2026-12-08 |
 | [iOS Developer Tools Engineer – Car Experience, Wireless Technologies & Ecosystems](https://jobs.apple.com/en-us/details/200675591/ios-developer-tools-engineer-car-experience-wireless-technologies-ecosystems) | iOS | Mid | Cupertino | 2026-12-04 | 2026-10-02 |
@@ -179,8 +177,8 @@ tech companies, scraped directly from each company's careers API every
 | [Swift Engineer, Find My](https://jobs.apple.com/en-us/details/200629964/swift-engineer-find-my) | iOS | Mid | Cupertino | 2026-09-17 | 2026-10-02 |
 | [Senior iOS Software Engineer — CloudKit](https://jobs.apple.com/en-us/details/200682986/senior-ios-software-engineer-cloudkit) | iOS | Senior | San Diego | 2026-09-14 | 2026-10-02 |
 | [iOS Full-Stack Software Engineer](https://jobs.apple.com/en-us/details/200680031/ios-full-stack-software-engineer) | iOS | Mid | Beijing | 2026-09-09 | 2026-10-02 |
+| [Agentic Swift Tooling Engineer - Development Experience](https://jobs.apple.com/en-us/details/200682474/agentic-swift-tooling-engineer-development-experience) 🆕 | iOS | Mid | Cupertino | 2026-09-09 | 2026-12-18 |
 | [iOS Software Engineer- Location Technologies](https://jobs.apple.com/en-us/details/200682345/ios-software-engineer-location-technologies) | iOS | Mid | Herzliya | 2026-09-08 | 2026-10-02 |
-| [Sr iOS Software Engineer - Creative Apps](https://jobs.apple.com/en-us/details/200678780/sr-ios-software-engineer-creative-apps) | iOS | Senior | Vancouver | 2026-08-20 | 2026-10-02 |
 | [UI Frameworks Engineer, macOS](https://jobs.apple.com/en-us/details/200672385/ui-frameworks-engineer-macos) | iOS | Mid | Cupertino | 2026-07-14 | 2026-10-02 |
 | [Software Engineer (Swift UI),  Employee Experience & Productivity](https://jobs.apple.com/en-us/details/200671398/software-engineer-swift-ui-employee-experience-productivity) | iOS | Mid | Austin | 2026-07-08 | 2026-10-02 |
 | [Senior iOS Applications Engineer - Q](https://jobs.apple.com/en-us/details/200665679/senior-ios-applications-engineer-q) | iOS | Senior | Herzliya | 2026-05-28 | 2026-10-28 |
@@ -303,12 +301,6 @@ tech companies, scraped directly from each company's careers API every
 | [Staff Software Engineer, Mobile and On-Device Agentic AI, XR](https://www.google.com/about/careers/applications/jobs/results/79215657723273926) | Mobile | Staff+ | San Francisco, CA, USA; San Jose, CA, USA | 2026-11-10 | 2026-11-10 |
 | [Senior Software Engineer, iOS, Google Photos](https://www.google.com/about/careers/applications/jobs/results/136190139708646086) | iOS | Senior | Sydney NSW, Australia | 2026-10-16 | 2026-10-16 |
 | [Mobile Software Engineer, Multiplatform, Early Careers](https://www.google.com/about/careers/applications/jobs/results/123365080841495238) | Mobile | Entry | Mexico City, CDMX, Mexico | 2025-12-17 | 2026-10-02 |
-
-## Instacart
-
-| Role | Platform | Level | Location | Posted | First seen |
-|---|---|---|---|---|---|
-| [Senior iOS Engineer](https://instacart.careers/job/?gh_jid=8386574) | iOS | Senior | Canada - Remote (ON, AB, BC, or NS Only) | 2026-11-13 | 2026-11-14 |
 
 ## Lyft
 

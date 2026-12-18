@@ -140,8 +140,9 @@
       "url": "https://job-boards.greenhouse.io/adyen/jobs/8354657"
     },
     "adyen:8416499": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-18",
       "company": "Adyen",
       "external_id": "8416499",
       "first_seen": "2026-12-13",
@@ -1603,8 +1604,9 @@
       "url": "https://jobs.apple.com/en-us/details/200678744/ios-engineer-apple-sports"
     },
     "apple:200678780": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-18",
       "company": "Apple",
       "external_id": "200678780",
       "first_seen": "2026-10-02",
@@ -1758,6 +1760,21 @@
       "posted": "2026-09-08",
       "title": "iOS Software Engineer- Location Technologies",
       "url": "https://jobs.apple.com/en-us/details/200682345/ios-software-engineer-location-technologies"
+    },
+    "apple:200682474": {
+      "active": true,
+      "category": "iOS",
+      "company": "Apple",
+      "external_id": "200682474",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "level": "Mid",
+      "locations": [
+        "Cupertino"
+      ],
+      "posted": "2026-09-09",
+      "title": "Agentic Swift Tooling Engineer - Development Experience",
+      "url": "https://jobs.apple.com/en-us/details/200682474/agentic-swift-tooling-engineer-development-experience"
     },
     "apple:200682975": {
       "active": false,
@@ -2515,8 +2532,9 @@
       "url": "https://jobs.apple.com/en-us/details/200698818/swift-software-engineer-productivity-apps"
     },
     "apple:200698868": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-18",
       "company": "Apple",
       "external_id": "200698868",
       "first_seen": "2026-12-10",
@@ -6361,8 +6379,9 @@
       "url": "https://instacart.careers/job/?gh_jid=8237987"
     },
     "instacart:8386574": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-18",
       "company": "Instacart",
       "external_id": "8386574",
       "first_seen": "2026-11-14",
@@ -9588,5 +9607,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-18T13:28:29Z"
+  "updated_at": "2026-12-18T22:34:14Z"
 }
