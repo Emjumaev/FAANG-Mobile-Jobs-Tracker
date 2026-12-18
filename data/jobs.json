@@ -5048,6 +5048,21 @@
       "title": "Test Engineering Manager, Android and Pixel System Test",
       "url": "https://www.google.com/about/careers/applications/jobs/results/134433573246509766"
     },
+    "google:134946709900796614": {
+      "active": true,
+      "category": "Android",
+      "company": "Google",
+      "external_id": "134946709900796614",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "level": "Staff+",
+      "locations": [
+        "Mountain View, CA, USA"
+      ],
+      "posted": "2026-12-18",
+      "title": "Staff Software Engineer, Mobile (Android), Photos Backup Ecosystems Integrations",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/134946709900796614"
+    },
     "google:135550975023686342": {
       "active": false,
       "category": "iOS",
@@ -7396,8 +7411,9 @@
       "url": "https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350644"
     },
     "oracle:350645": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-18",
       "company": "Oracle",
       "external_id": "350645",
       "first_seen": "2026-11-17",
@@ -8684,7 +8700,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9556,9 +9572,9 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8200951"
     },
     "wolt:8262171": {
-      "active": true,
+      "active": false,
       "category": "iOS",
-      "closed": "2026-12-08",
+      "closed": "2026-12-18",
       "company": "Wolt",
       "external_id": "8262171",
       "first_seen": "2026-11-24",
@@ -9572,5 +9588,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-18T06:02:05Z"
+  "updated_at": "2026-12-18T13:28:29Z"
 }

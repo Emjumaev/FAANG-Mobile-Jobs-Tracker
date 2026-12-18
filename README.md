@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-18 06:02:05 UTC** · 📌 **213** open mobile jobs
+> 🕐 Last updated: **2026-12-18 13:28:29 UTC** · 📌 **212** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **90** iOS · **74** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
-> · By level: 4 Intern · 2 Entry · 98 Mid · 58 Senior · 36 Staff+ · 15 Manager
+> 📊 By platform: **89** iOS · **74** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
+> · By level: 4 Intern · 1 Entry · 98 Mid · 57 Senior · 37 Staff+ · 15 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -41,7 +41,7 @@ tech companies, scraped directly from each company's careers API every
 | [Epic Games](#epic-games) | 4 |
 | Figma | — |
 | GitHub | — |
-| [Google](#google) | 14 |
+| [Google](#google) | 15 |
 | [Instacart](#instacart) | 1 |
 | Intel | — |
 | [Lyft](#lyft) | 5 |
@@ -54,7 +54,7 @@ tech companies, scraped directly from each company's careers API every
 | [NVIDIA](#nvidia) | 1 |
 | [Netflix](#netflix) | 4 |
 | [OpenAI](#openai) | 6 |
-| [Oracle](#oracle) | 1 |
+| Oracle | — |
 | [PayPal](#paypal) | 5 |
 | Pinterest | — |
 | [Proton](#proton) | 8 |
@@ -72,7 +72,7 @@ tech companies, scraped directly from each company's careers API every
 | Tripadvisor | — |
 | Twitch | — |
 | [Waymo](#waymo) | 5 |
-| [Wolt](#wolt) | 1 |
+| Wolt | — |
 | ByteDance / TikTok | *joinbytedance.com's job-search API rejects requests that don't carry its in-browser client signature; needs a headless browser* |
 | LinkedIn | *careers site only links to linkedin.com/jobs, which is authwalled and prohibits scraping* |
 | Qualcomm | *Eightfold-hosted careers.qualcomm.com returns 403 to every non-browser client; needs a headless browser* |
@@ -288,6 +288,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Staff Software Engineer, Mobile (Android), Photos Backup Ecosystems Integrations](https://www.google.com/about/careers/applications/jobs/results/134946709900796614) 🆕 | Android | Staff+ | Mountain View, CA, USA | 2026-12-18 | 2026-12-18 |
 | [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/81916439459439302) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-17 | 2026-12-17 |
 | [Senior Software Engineer, Android Formal Verification](https://www.google.com/about/careers/applications/jobs/results/108949809729020614) 🆕 | Android | Senior | Cambridge, MA, USA | 2026-12-11 | 2026-12-11 |
 | [Software Engineer, Business Mobile App, Payments](https://www.google.com/about/careers/applications/jobs/results/122434374950888134) | Mobile | Mid | Singapore | 2026-12-08 | 2026-12-08 |
@@ -378,12 +379,6 @@ tech companies, scraped directly from each company's careers API every
 | [iOS Engineer, Applied Foundations](https://jobs.ashbyhq.com/openai/775240dd-6d36-401a-acca-128df0459610) | iOS | Mid | San Francisco | 2026-01-20 | 2026-10-02 |
 | [Android Engineer, Applied Foundations](https://jobs.ashbyhq.com/openai/6202038a-323b-43ce-ae10-534acba4145c) | Android | Mid | San Francisco | 2026-01-20 | 2026-10-02 |
 
-## Oracle
-
-| Role | Platform | Level | Location | Posted | First seen |
-|---|---|---|---|---|---|
-| [Junior Android Software Engineer](https://careers.oracle.com/jobs/#en/sites/jobsearch/job/350645) | Android | Entry | BRNO, Czech Republic | 2026-11-27 | 2026-11-17 |
-
 ## PayPal
 
 | Role | Platform | Level | Location | Posted | First seen |
@@ -437,7 +432,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
@@ -482,12 +477,6 @@ tech companies, scraped directly from each company's careers API every
 | [Senior Android Engineer, In-Car Experience](https://careers.withwaymo.com/jobs?gh_jid=7484282) | Android | Senior | Mountain View, CA, US; San Francisco, CA, US | 2025-12-26 | 2026-10-02 |
 | [Sr Software Engineer, Android Automotive](https://careers.withwaymo.com/jobs?gh_jid=7438665) | Android | Senior | Mountain View, California, USA | 2025-12-19 | 2026-10-02 |
 | [Senior Android Platform Engineer](https://careers.withwaymo.com/jobs?gh_jid=7382506) | Android | Senior | Mountain View, CA, USA; San Francisco, CA, USA | 2025-11-07 | 2026-10-02 |
-
-## Wolt
-
-| Role | Platform | Level | Location | Posted | First seen |
-|---|---|---|---|---|---|
-| [Senior Mobile Engineer, iOS - New Verticals EMEA](https://job-boards.greenhouse.io/wolt/jobs/8262171) | iOS | Senior | Helsinki, Finland | 2026-11-23 | 2026-11-24 |
 
 
 ---
