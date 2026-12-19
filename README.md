@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-19 05:47:11 UTC** · 📌 **212** open mobile jobs
+> 🕐 Last updated: **2026-12-19 12:48:20 UTC** · 📌 **211** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **91** iOS · **72** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
-> · By level: 4 Intern · 1 Entry · 101 Mid · 56 Senior · 37 Staff+ · 13 Manager
+> 📊 By platform: **91** iOS · **71** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
+> · By level: 4 Intern · 1 Entry · 101 Mid · 56 Senior · 37 Staff+ · 12 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -24,7 +24,7 @@ tech companies, scraped directly from each company's careers API every
 | [Adyen](#adyen) | 2 |
 | [Affirm](#affirm) | 4 |
 | [Airbnb](#airbnb) | 3 |
-| [Amazon](#amazon) | 9 |
+| [Amazon](#amazon) | 8 |
 | [Anthropic](#anthropic) | 2 |
 | [Apple](#apple) | 49 |
 | [Block](#block) | 4 |
@@ -124,7 +124,6 @@ tech companies, scraped directly from each company's careers API every
 | [Software Development Manager, Mobile App Foundations](https://www.amazon.jobs/en/jobs/10568011/software-development-manager-mobile-app-foundations) | Mobile | Manager | Seattle, Washington, USA | 2026-10-02 | 2026-10-14 |
 | [Principal Software Engineer, Fulfillment by Amazon - IOS](https://www.amazon.jobs/en/jobs/10530757/principal-software-engineer-fulfillment-by-amazon-ios) | iOS | Staff+ | Bengaluru, Karnataka, IND | 2026-09-06 | 2026-10-02 |
 | [Sr. Front-End Mobile Engineer, Aza & PXT AI](https://www.amazon.jobs/en/jobs/10505565/sr-front-end-mobile-engineer-aza-pxt-ai) | Mobile | Senior | Bellevue, Washington, USA | 2026-08-18 | 2026-10-08 |
-| [Software Development Manager, Prime Video Mobile Android](https://www.amazon.jobs/en/jobs/10504584/software-development-manager-prime-video-mobile-android) | Android | Manager | Seattle, Washington, USA | 2026-08-18 | 2026-10-02 |
 | [Security Engineering Manager, Stores Org Mobile Security](https://www.amazon.jobs/en/jobs/10497967/security-engineering-manager-stores-org-mobile-security) | Mobile | Manager | Texas, USA | 2026-08-10 | 2026-10-02 |
 
 ## Anthropic
@@ -428,7 +427,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap

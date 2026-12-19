@@ -583,8 +583,9 @@
       "url": "https://www.amazon.jobs/en/jobs/10502541/sr-builder-mobile-sr-sde-ring"
     },
     "amazon:10504584": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-19",
       "company": "Amazon",
       "external_id": "10504584",
       "first_seen": "2026-10-02",
@@ -8779,7 +8780,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9667,5 +9668,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-19T05:47:11Z"
+  "updated_at": "2026-12-19T12:48:20Z"
 }
