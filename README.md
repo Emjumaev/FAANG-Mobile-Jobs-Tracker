@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-18 22:34:14 UTC** · 📌 **209** open mobile jobs
+> 🕐 Last updated: **2026-12-19 05:47:11 UTC** · 📌 **212** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **87** iOS · **73** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
-> · By level: 4 Intern · 1 Entry · 98 Mid · 55 Senior · 37 Staff+ · 14 Manager
+> 📊 By platform: **91** iOS · **72** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
+> · By level: 4 Intern · 1 Entry · 101 Mid · 56 Senior · 37 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -26,7 +26,7 @@ tech companies, scraped directly from each company's careers API every
 | [Airbnb](#airbnb) | 3 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 45 |
+| [Apple](#apple) | 49 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 5 |
@@ -71,7 +71,7 @@ tech companies, scraped directly from each company's careers API every
 | [SumUp](#sumup) | 2 |
 | Tripadvisor | — |
 | Twitch | — |
-| [Waymo](#waymo) | 5 |
+| [Waymo](#waymo) | 4 |
 | Wolt | — |
 | ByteDance / TikTok | *joinbytedance.com's job-search API rejects requests that don't carry its in-browser client signature; needs a headless browser* |
 | LinkedIn | *careers site only links to linkedin.com/jobs, which is authwalled and prohibits scraping* |
@@ -138,6 +138,10 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [macOS/iOS Software Engineer, Sensing Software](https://jobs.apple.com/en-us/details/200699654/macos-ios-software-engineer-sensing-software) 🆕 | iOS | Mid | Sunnyvale | 2026-12-19 | 2026-12-19 |
+| [iOS & macOS Software Engineer, Screen Time](https://jobs.apple.com/en-us/details/200701763/ios-macos-software-engineer-screen-time) 🆕 | iOS | Mid | Cupertino | 2026-12-19 | 2026-12-19 |
+| [Software Development Engineer - iOS for Keyboard](https://jobs.apple.com/en-us/details/200701727/software-development-engineer-ios-for-keyboard) 🆕 | iOS | Mid | Cupertino | 2026-12-19 | 2026-12-19 |
+| [Senior iOS Engineer, Creator Studio](https://jobs.apple.com/en-us/details/200701812/senior-ios-engineer-creator-studio) 🆕 | iOS | Senior | Pittsburgh | 2026-12-19 | 2026-12-19 |
 | [iOS Software Engineering Manager (Clock App and System), Intelligent System Experience](https://jobs.apple.com/en-us/details/200697874/ios-software-engineering-manager-clock-app-and-system-intelligent-system-experience) | iOS | Manager | Cupertino | 2026-12-16 | 2026-12-04 |
 | [Senior iOS Frameworks Engineer - Services Special Project](https://jobs.apple.com/en-us/details/200699682/senior-ios-frameworks-engineer-services-special-project) 🆕 | iOS | Senior | Cupertino | 2026-12-15 | 2026-12-15 |
 | [Senior iOS Engineer, Retail Demo Apps](https://jobs.apple.com/en-us/details/200699432/senior-ios-engineer-retail-demo-apps) 🆕 | iOS | Senior | Sunnyvale | 2026-12-12 | 2026-12-13 |
@@ -288,7 +292,7 @@ tech companies, scraped directly from each company's careers API every
 |---|---|---|---|---|---|
 | [Staff Software Engineer, Mobile (Android), Photos Backup Ecosystems Integrations](https://www.google.com/about/careers/applications/jobs/results/134946709900796614) 🆕 | Android | Staff+ | Mountain View, CA, USA | 2026-12-18 | 2026-12-18 |
 | [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/81916439459439302) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-17 | 2026-12-17 |
-| [Senior Software Engineer, Android Formal Verification](https://www.google.com/about/careers/applications/jobs/results/108949809729020614) 🆕 | Android | Senior | Cambridge, MA, USA | 2026-12-11 | 2026-12-11 |
+| [Senior Software Engineer, Android Formal Verification](https://www.google.com/about/careers/applications/jobs/results/108949809729020614) | Android | Senior | Cambridge, MA, USA | 2026-12-11 | 2026-12-11 |
 | [Software Engineer, Business Mobile App, Payments](https://www.google.com/about/careers/applications/jobs/results/122434374950888134) | Mobile | Mid | Singapore | 2026-12-08 | 2026-12-08 |
 | [Senior Director, Developer Relations, Android](https://www.google.com/about/careers/applications/jobs/results/115929389283058374) | Android | Manager | Mountain View, CA, USA | 2026-12-07 | 2026-12-08 |
 | [Software Engineer, Android Laptops and Tablets Camera](https://www.google.com/about/careers/applications/jobs/results/82694374000861894) | Android | Mid | New Taipei, Banqiao District, New Taipei City, Taiwan | 2026-11-30 | 2026-12-01 |
@@ -424,7 +428,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
@@ -465,7 +469,6 @@ tech companies, scraped directly from each company's careers API every
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [Senior Android Engineer, Booking](https://careers.withwaymo.com/jobs?gh_jid=8373925) | Android | Senior | Mountain View, CA, USA | 2026-11-30 | 2026-12-01 |
-| [Senior Staff Tech Lead Manager, Android In-Car Experience](https://careers.withwaymo.com/jobs?gh_jid=7932205) | Android | Manager | Mountain View, CA, USA | 2026-05-18 | 2026-10-29 |
 | [Senior Android Engineer, In-Car Experience](https://careers.withwaymo.com/jobs?gh_jid=7484282) | Android | Senior | Mountain View, CA, US; San Francisco, CA, US | 2025-12-26 | 2026-10-02 |
 | [Sr Software Engineer, Android Automotive](https://careers.withwaymo.com/jobs?gh_jid=7438665) | Android | Senior | Mountain View, California, USA | 2025-12-19 | 2026-10-02 |
 | [Senior Android Platform Engineer](https://careers.withwaymo.com/jobs?gh_jid=7382506) | Android | Senior | Mountain View, CA, USA; San Francisco, CA, USA | 2025-11-07 | 2026-10-02 |
