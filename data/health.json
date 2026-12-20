@@ -2,10 +2,11 @@
   "failed": {
     "Adobe": "request failed after 3 attempts: POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs (HTTP 429)",
     "Intel": "request failed after 3 attempts: POST https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (HTTP 429)",
-    "Meta": "meta graphql response missing all_jobs (doc_id likely rotated): {'errors': [{'message': 'A server error missing_required_variable_value occured. Check server logs for details.', 'severity': 'CRITICAL', 'mids': ['5dd0881ecb3d703975bbf8a467d8d257'], 'debug_link': 'h",
     "NVIDIA": "request failed after 3 attempts: POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (HTTP 429)",
     "PayPal": "request failed after 3 attempts: POST https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs (HTTP 429)",
-    "Snap": "request failed after 3 attempts: POST https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs (HTTP 429)"
+    "Salesforce": "request failed after 3 attempts: POST https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs (403 Client Error: Forbidden for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs)",
+    "Snap": "request failed after 3 attempts: POST https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs (HTTP 429)",
+    "Snowflake": "request failed after 3 attempts: POST https://careers.snowflake.com/widgets (403 Client Error: Forbidden for url: https://careers.snowflake.com/widgets)"
   },
   "succeeded": [
     "Adyen",
@@ -31,6 +32,7 @@
     "Google",
     "Instacart",
     "Lyft",
+    "Meta",
     "Microsoft",
     "MongoDB",
     "Monzo",
@@ -45,9 +47,7 @@
     "Riot Games",
     "Robinhood",
     "Roblox",
-    "Salesforce",
     "Scale AI",
-    "Snowflake",
     "Spotify",
     "Stripe",
     "SumUp",

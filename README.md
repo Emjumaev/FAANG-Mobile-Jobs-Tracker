@@ -8,7 +8,7 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-19 21:44:22 UTC** · 📌 **211** open mobile jobs
+> 🕐 Last updated: **2026-12-20 05:40:27 UTC** · 📌 **211** open mobile jobs
 > · 🆕 = added in the last 7 days
 
 > 📊 By platform: **91** iOS · **71** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
@@ -309,7 +309,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Software Engineer, iOS](https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002) 🆕 | iOS | Senior | Toronto, Canada | 2026-12-11 | 2026-12-12 |
+| [Senior Software Engineer, iOS](https://app.careerpuck.com/job-board/lyft/job/8982342002?gh_jid=8982342002) | iOS | Senior | Toronto, Canada | 2026-12-11 | 2026-12-12 |
 | [Développeur(se) Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8950105002?gh_jid=8950105002) | Android | Mid | Montreal, Canada | 2026-11-18 | 2026-11-18 |
 | [Android Software Developer, Lyft Urban Solutions](https://app.careerpuck.com/job-board/lyft/job/8950102002?gh_jid=8950102002) | Android | Mid | Montreal, Canada | 2026-11-18 | 2026-11-18 |
 | [Ingénieur Logiciel Android, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8743515002?gh_jid=8743515002) | Android | Mid | Montreal, Canada | 2026-08-28 | 2026-10-02 |
