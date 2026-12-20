@@ -8,7 +8,7 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-20 12:54:52 UTC** · 📌 **212** open mobile jobs
+> 🕐 Last updated: **2026-12-20 21:59:56 UTC** · 📌 **212** open mobile jobs
 > · 🆕 = added in the last 7 days
 
 > 📊 By platform: **91** iOS · **72** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
@@ -323,7 +323,7 @@ tech companies, scraped directly from each company's careers API every
 | [Software Engineer, iOS - Standalone Apps](https://www.metacareers.com/jobs/1825938675214521) 🆕 | iOS | Mid | Menlo Park, CA | — | 2026-12-15 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/1812755293205458) 🆕 | Android | Mid | San Francisco, CA | — | 2026-12-15 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/1773988763858457) | Android | Mid | Seattle, WA | — | 2026-12-10 |
-| [Software Engineer, Android](https://www.metacareers.com/jobs/1707885460952119) | Android | Mid | Tel Aviv, Israel | — | 2026-12-08 |
+| [Software Engineer, Android](https://www.metacareers.com/jobs/1707885460952119) | Android | Mid | — | — | 2026-12-08 |
 | [iOS Engineer, WhatsApp](https://www.metacareers.com/jobs/29030081546642214) | iOS | Mid | Menlo Park, CA; Remote, US; San Francisco, CA | — | 2026-11-19 |
 | [Android Engineer, WhatsApp](https://www.metacareers.com/jobs/980479324710261) | Android | Mid | Menlo Park, CA | — | 2026-11-19 |
 | [Android Engineer (Technical Leadership), WhatsApp](https://www.metacareers.com/jobs/1734756811407923) | Android | Mid | Menlo Park, CA | — | 2026-11-19 |
