@@ -583,13 +583,13 @@
       "url": "https://www.amazon.jobs/en/jobs/10502541/sr-builder-mobile-sr-sde-ring"
     },
     "amazon:10504584": {
-      "active": false,
+      "active": true,
       "category": "Android",
       "closed": "2026-12-19",
       "company": "Amazon",
       "external_id": "10504584",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "level": "Manager",
       "locations": [
         "Seattle, Washington, USA"
@@ -8728,7 +8728,7 @@
       "company": "Salesforce",
       "external_id": "JR360080",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "level": "Staff+",
       "locations": [
         "5 Locations"
@@ -8775,7 +8775,7 @@
       "company": "Salesforce",
       "external_id": "JR367800",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "level": "Staff+",
       "locations": [
         "3 Locations"
@@ -8915,7 +8915,7 @@
       "company": "Snowflake",
       "external_id": "afc18d2f-3f05-424d-8225-0845c624d948",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "level": "Mid",
       "locations": [
         "Menlo Park, California, United States"
@@ -9668,5 +9668,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-20T05:40:27Z"
+  "updated_at": "2026-12-20T12:54:52Z"
 }
