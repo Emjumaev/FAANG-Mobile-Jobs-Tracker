@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-21 06:18:46 UTC** · 📌 **211** open mobile jobs
+> 🕐 Last updated: **2026-12-21 16:12:17 UTC** · 📌 **207** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **91** iOS · **71** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
-> · By level: 3 Intern · 1 Entry · 101 Mid · 56 Senior · 37 Staff+ · 13 Manager
+> 📊 By platform: **89** iOS · **69** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
+> · By level: 3 Intern · 1 Entry · 98 Mid · 55 Senior · 37 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -45,11 +45,11 @@ tech companies, scraped directly from each company's careers API every
 | Instacart | — |
 | Intel | — |
 | [Lyft](#lyft) | 5 |
-| [Meta](#meta) | 14 |
+| [Meta](#meta) | 13 |
 | Microsoft | — |
 | MongoDB | — |
 | [Monzo](#monzo) | 2 |
-| [Mozilla](#mozilla) | 2 |
+| Mozilla | — |
 | N26 | — |
 | [NVIDIA](#nvidia) | 1 |
 | [Netflix](#netflix) | 4 |
@@ -68,7 +68,7 @@ tech companies, scraped directly from each company's careers API every
 | [Snowflake](#snowflake) | 1 |
 | Spotify | — |
 | [Stripe](#stripe) | 6 |
-| [SumUp](#sumup) | 2 |
+| [SumUp](#sumup) | 1 |
 | Tripadvisor | — |
 | Twitch | — |
 | [Waymo](#waymo) | 4 |
@@ -323,7 +323,6 @@ tech companies, scraped directly from each company's careers API every
 | [Software Engineer, iOS - Standalone Apps](https://www.metacareers.com/jobs/1825938675214521) 🆕 | iOS | Mid | Menlo Park, CA | — | 2026-12-15 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/1812755293205458) 🆕 | Android | Mid | San Francisco, CA | — | 2026-12-15 |
 | [Software Engineer, Android](https://www.metacareers.com/jobs/1773988763858457) | Android | Mid | Seattle, WA | — | 2026-12-10 |
-| [Software Engineer, Android](https://www.metacareers.com/jobs/1707885460952119) | Android | Mid | — | — | 2026-12-08 |
 | [iOS Engineer, WhatsApp](https://www.metacareers.com/jobs/29030081546642214) | iOS | Mid | Menlo Park, CA; Remote, US; San Francisco, CA | — | 2026-11-19 |
 | [Android Engineer, WhatsApp](https://www.metacareers.com/jobs/980479324710261) | Android | Mid | Menlo Park, CA | — | 2026-11-19 |
 | [Android Engineer (Technical Leadership), WhatsApp](https://www.metacareers.com/jobs/1734756811407923) | Android | Mid | Menlo Park, CA | — | 2026-11-19 |
@@ -341,13 +340,6 @@ tech companies, scraped directly from each company's careers API every
 |---|---|---|---|---|---|
 | [Android Engineer](https://job-boards.greenhouse.io/monzo/jobs/7343996) | Android | Mid | Barcelona | 2025-10-21 | 2026-10-02 |
 | [Senior Android Engineer](https://job-boards.greenhouse.io/monzo/jobs/6674282) | Android | Senior | Barcelona | 2025-03-06 | 2026-10-29 |
-
-## Mozilla
-
-| Role | Platform | Level | Location | Posted | First seen |
-|---|---|---|---|---|---|
-| [iOS Software Engineer](https://job-boards.greenhouse.io/mozilla/jobs/8302305) | iOS | Mid | Remote Canada | 2026-11-04 | 2026-11-04 |
-| [iOS Software Engineer](https://job-boards.greenhouse.io/mozilla/jobs/8353272) | iOS | Mid | Remote Germany | 2026-11-04 | 2026-11-04 |
 
 ## NVIDIA
 
@@ -427,7 +419,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
@@ -460,7 +452,6 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Android Engineer- Hardware](https://sumup.com/careers/positions/8794602002?gh_jid=8794602002) | Android | Senior | Berlin, Germany | 2026-09-22 | 2026-10-02 |
 | [Senior Android Engineer - KMP](https://sumup.com/careers/positions/8003469002?gh_jid=8003469002) | Android | Senior | Berlin, Germany | 2025-11-12 | 2026-10-02 |
 
 ## Waymo

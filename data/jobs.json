@@ -6713,8 +6713,9 @@
       "url": "https://www.metacareers.com/jobs/1598332891844375"
     },
     "meta:1707885460952119": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-21",
       "company": "Meta",
       "external_id": "1707885460952119",
       "first_seen": "2026-12-08",
@@ -7134,8 +7135,9 @@
       "url": "https://job-boards.greenhouse.io/mozilla/jobs/8112219"
     },
     "mozilla:8302305": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-21",
       "company": "Mozilla",
       "external_id": "8302305",
       "first_seen": "2026-11-04",
@@ -7165,8 +7167,9 @@
       "url": "https://job-boards.greenhouse.io/mozilla/jobs/8303784"
     },
     "mozilla:8353272": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-21",
       "company": "Mozilla",
       "external_id": "8353272",
       "first_seen": "2026-11-04",
@@ -8778,7 +8781,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9214,9 +9217,9 @@
       "url": "https://sumup.com/careers/positions/8773681002?gh_jid=8773681002"
     },
     "sumup:8794602002": {
-      "active": true,
+      "active": false,
       "category": "Android",
-      "closed": "2026-11-18",
+      "closed": "2026-12-21",
       "company": "SumUp",
       "external_id": "8794602002",
       "first_seen": "2026-10-02",
@@ -9666,5 +9669,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-21T06:18:46Z"
+  "updated_at": "2026-12-21T16:12:17Z"
 }
