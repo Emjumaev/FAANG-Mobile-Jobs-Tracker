@@ -6133,6 +6133,21 @@
       "title": "Software Engineer, Android Laptops and Tablets Camera",
       "url": "https://www.google.com/about/careers/applications/jobs/results/89540421947925190"
     },
+    "google:90400649136480966": {
+      "active": true,
+      "category": "Mobile",
+      "company": "Google",
+      "external_id": "90400649136480966",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "level": "Manager",
+      "locations": [
+        "Mountain View, CA, USA"
+      ],
+      "posted": "2026-12-22",
+      "title": "Engineering Manager, YouTube Media Engine (Mobile)",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/90400649136480966"
+    },
     "google:91392755443344070": {
       "active": false,
       "category": "Android",
@@ -6773,6 +6788,21 @@
       "posted": null,
       "title": "Software Engineer, Android",
       "url": "https://www.metacareers.com/jobs/1773988763858457"
+    },
+    "meta:1805871593942690": {
+      "active": true,
+      "category": "Android",
+      "company": "Meta",
+      "external_id": "1805871593942690",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "level": "Mid",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "posted": null,
+      "title": "Software Engineer, Android",
+      "url": "https://www.metacareers.com/jobs/1805871593942690"
     },
     "meta:1812755293205458": {
       "active": true,
@@ -8799,7 +8829,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9687,5 +9717,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-22T01:04:51Z"
+  "updated_at": "2026-12-22T14:38:53Z"
 }
