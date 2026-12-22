@@ -2948,6 +2948,21 @@
       "title": "Senior Software Engineer - Mobile",
       "url": "https://careers.cisco.com/global/en/job/2032077"
     },
+    "cisco:2033673": {
+      "active": true,
+      "category": "Android",
+      "company": "Cisco",
+      "external_id": "2033673",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "level": "Senior",
+      "locations": [
+        "Galway, Ireland"
+      ],
+      "posted": "2026-12-22",
+      "title": "Senior Software Engineer \u2013 Android Platform",
+      "url": "https://careers.cisco.com/global/en/job/2033673"
+    },
     "cloudflare:8248635": {
       "active": true,
       "category": "Mobile",
@@ -3207,6 +3222,21 @@
       "posted": "2026-11-25",
       "title": "Senior Software Engineer, Native Mobile",
       "url": "https://www.coinbase.com/careers/positions/8417630?gh_jid=8417630"
+    },
+    "coinbase:8509053": {
+      "active": true,
+      "category": "Mobile",
+      "company": "Coinbase",
+      "external_id": "8509053",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "level": "Senior",
+      "locations": [
+        "Remote - Brazil"
+      ],
+      "posted": "2026-12-22",
+      "title": "Senior Software Engineer, Native Mobile",
+      "url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053"
     },
     "coupang:6482283": {
       "active": false,
@@ -9717,5 +9747,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-22T14:38:53Z"
+  "updated_at": "2026-12-22T23:36:01Z"
 }

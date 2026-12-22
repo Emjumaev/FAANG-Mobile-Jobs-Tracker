@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-22 14:38:53 UTC** · 📌 **209** open mobile jobs
+> 🕐 Last updated: **2026-12-22 23:36:01 UTC** · 📌 **211** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **90** iOS · **69** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
-> · By level: 3 Intern · 1 Entry · 100 Mid · 55 Senior · 37 Staff+ · 13 Manager
+> 📊 By platform: **90** iOS · **70** Android · **4** iOS & Android · **1** Cross-platform · **46** Mobile
+> · By level: 3 Intern · 1 Entry · 100 Mid · 57 Senior · 37 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -29,9 +29,9 @@ tech companies, scraped directly from each company's careers API every
 | [Apple](#apple) | 49 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
-| [Cisco](#cisco) | 5 |
+| [Cisco](#cisco) | 6 |
 | [Cloudflare](#cloudflare) | 2 |
-| [Coinbase](#coinbase) | 11 |
+| [Coinbase](#coinbase) | 12 |
 | [Coupang](#coupang) | 7 |
 | [Databricks](#databricks) | 1 |
 | [Deliveroo](#deliveroo) | 3 |
@@ -207,6 +207,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior Software Engineer – Android Platform](https://careers.cisco.com/global/en/job/2033673) 🆕 | Android | Senior | Galway, Ireland | 2026-12-22 | 2026-12-22 |
 | [Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032074) | Mobile | Mid | Slovakia | 2026-12-10 | 2026-12-10 |
 | [Senior Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032077) | Mobile | Senior | Slovakia | 2026-12-10 | 2026-12-10 |
 | [Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years](https://careers.cisco.com/global/en/job/2030090) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
@@ -224,6 +225,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053) 🆕 | Mobile | Senior | Remote - Brazil | 2026-12-22 | 2026-12-22 |
 | [Staff Software Engineer, Native Mobile (iOS/Android)](https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303) 🆕 | iOS & Android | Staff+ | Remote - USA | 2026-12-16 | 2026-12-17 |
 | [Senior Software Engineer, Native Mobile - International](https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028) | Mobile | Senior | Remote - Singapore | 2026-11-19 | 2026-11-19 |
 | [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850) | Mobile | Staff+ | Remote - USA | 2026-11-06 | 2026-11-06 |
