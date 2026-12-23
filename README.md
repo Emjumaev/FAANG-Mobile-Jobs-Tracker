@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-23 14:22:22 UTC** · 📌 **212** open mobile jobs
+> 🕐 Last updated: **2026-12-23 23:33:48 UTC** · 📌 **211** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **92** iOS · **70** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
-> · By level: 4 Intern · 1 Entry · 100 Mid · 57 Senior · 37 Staff+ · 13 Manager
+> 📊 By platform: **91** iOS · **70** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
+> · By level: 4 Intern · 1 Entry · 100 Mid · 57 Senior · 36 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -41,7 +41,7 @@ tech companies, scraped directly from each company's careers API every
 | [Epic Games](#epic-games) | 4 |
 | Figma | — |
 | GitHub | — |
-| [Google](#google) | 15 |
+| [Google](#google) | 14 |
 | Instacart | — |
 | Intel | — |
 | [Lyft](#lyft) | 5 |
@@ -302,7 +302,6 @@ tech companies, scraped directly from each company's careers API every
 | [Senior Software Engineer, Android Trust](https://www.google.com/about/careers/applications/jobs/results/100581706976633542) | Android | Senior | Singapore | 2026-11-25 | 2026-11-25 |
 | [Engineering Manager, Developer and Agent Experience, Android Velocity and Quality](https://www.google.com/about/careers/applications/jobs/results/77415546735207110) | Android | Manager | Singapore | 2026-11-25 | 2026-11-25 |
 | [Staff Software Engineer, YouTube, Mobile Frameworks](https://www.google.com/about/careers/applications/jobs/results/95639625548079814) | Mobile | Staff+ | San Bruno, CA, USA | 2026-11-24 | 2026-11-24 |
-| [Staff Software Engineer, Mobile (iOS)](https://www.google.com/about/careers/applications/jobs/results/119288402674623174) | iOS | Staff+ | London, UK | 2026-11-23 | 2026-11-24 |
 | [Security Engineer Manager, Android Malware Analysis, Android Ecosystem](https://www.google.com/about/careers/applications/jobs/results/142178585497477830) | Android | Manager | Bengaluru, Karnataka, India | 2026-11-23 | 2026-11-24 |
 | [Staff Software Engineer, Mobile and On-Device Agentic AI, XR](https://www.google.com/about/careers/applications/jobs/results/79215657723273926) | Mobile | Staff+ | San Francisco, CA, USA; San Jose, CA, USA | 2026-11-10 | 2026-11-10 |
 | [Senior Software Engineer, iOS, Google Photos](https://www.google.com/about/careers/applications/jobs/results/136190139708646086) | iOS | Senior | Sydney NSW, Australia | 2026-10-16 | 2026-10-16 |

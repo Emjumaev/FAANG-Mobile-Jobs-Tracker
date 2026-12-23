@@ -4561,8 +4561,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/119152741032305350"
     },
     "google:119288402674623174": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-23",
       "company": "Google",
       "external_id": "119288402674623174",
       "first_seen": "2026-11-24",
@@ -9777,5 +9778,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-23T14:22:22Z"
+  "updated_at": "2026-12-23T23:33:48Z"
 }
