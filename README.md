@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-24 14:26:04 UTC** · 📌 **209** open mobile jobs
+> 🕐 Last updated: **2026-12-24 23:18:35 UTC** · 📌 **208** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **90** iOS · **69** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
-> · By level: 4 Intern · 1 Entry · 98 Mid · 57 Senior · 36 Staff+ · 13 Manager
+> 📊 By platform: **89** iOS · **69** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
+> · By level: 4 Intern · 1 Entry · 97 Mid · 57 Senior · 36 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -29,7 +29,7 @@ tech companies, scraped directly from each company's careers API every
 | [Apple](#apple) | 49 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
-| [Cisco](#cisco) | 6 |
+| [Cisco](#cisco) | 5 |
 | [Cloudflare](#cloudflare) | 1 |
 | [Coinbase](#coinbase) | 12 |
 | [Coupang](#coupang) | 7 |
@@ -211,7 +211,6 @@ tech companies, scraped directly from each company's careers API every
 | [Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032074) | Mobile | Mid | Slovakia | 2026-12-10 | 2026-12-10 |
 | [Senior Software Engineer - Mobile](https://careers.cisco.com/global/en/job/2032077) | Mobile | Senior | Slovakia | 2026-12-10 | 2026-12-10 |
 | [Software Engineer- l2, L3 forwarding, C/C ++, IOS XR  4 to 8 years](https://careers.cisco.com/global/en/job/2030090) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
-| [Software Engineer - L2 L3 forwarding, C / C++, IOS XR  8 to 10 years](https://careers.cisco.com/global/en/job/2030084) | iOS | Mid | Bangalore, India | 2026-11-27 | 2026-11-27 |
 | [Software Engineer- Software Test Engineer – IOS XR \| Python Automation \| L0/L1 Optical Testing 8 - 10 years](https://careers.cisco.com/global/en/job/2027016) | iOS | Mid | Bangalore, India | 2026-11-03 | 2026-11-03 |
 
 ## Cloudflare

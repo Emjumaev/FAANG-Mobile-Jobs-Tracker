@@ -2905,8 +2905,9 @@
       "url": "https://careers.cisco.com/global/en/job/2028670"
     },
     "cisco:2030084": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-24",
       "company": "Cisco",
       "external_id": "2030084",
       "first_seen": "2026-11-27",
@@ -9780,5 +9781,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-24T14:26:04Z"
+  "updated_at": "2026-12-24T23:18:35Z"
 }
