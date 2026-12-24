@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-23 23:33:48 UTC** · 📌 **211** open mobile jobs
+> 🕐 Last updated: **2026-12-24 06:45:23 UTC** · 📌 **210** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **91** iOS · **70** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
-> · By level: 4 Intern · 1 Entry · 100 Mid · 57 Senior · 36 Staff+ · 13 Manager
+> 📊 By platform: **90** iOS · **70** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
+> · By level: 4 Intern · 1 Entry · 99 Mid · 57 Senior · 36 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -26,7 +26,7 @@ tech companies, scraped directly from each company's careers API every
 | [Airbnb](#airbnb) | 3 |
 | [Amazon](#amazon) | 9 |
 | [Anthropic](#anthropic) | 2 |
-| [Apple](#apple) | 50 |
+| [Apple](#apple) | 49 |
 | [Block](#block) | 4 |
 | [Bloomberg](#bloomberg) | 1 |
 | [Cisco](#cisco) | 6 |
@@ -177,7 +177,6 @@ tech companies, scraped directly from each company's careers API every
 | [UI and iOS Platform Software Engineer, Safari](https://jobs.apple.com/en-us/details/200671616/ui-and-ios-platform-software-engineer-safari) | iOS | Mid | Cupertino | 2026-10-09 | 2026-10-02 |
 | [Full-Stack/iOS Engineer (iOS + Backend) - iCloud Products](https://jobs.apple.com/en-us/details/200687574/full-stack-ios-engineer-ios-backend-icloud-products) | iOS | Mid | Austin | 2026-10-07 | 2026-10-07 |
 | [iOS SpringBoard Engineer - Graphic Wallpapers & Screensavers](https://jobs.apple.com/en-us/details/200674686/ios-springboard-engineer-graphic-wallpapers-screensavers) | iOS | Mid | Cupertino | 2026-10-01 | 2026-10-02 |
-| [Software Engineer, (iOS Applications)](https://jobs.apple.com/en-us/details/200685357/software-engineer-ios-applications) | iOS | Mid | Shanghai | 2026-09-23 | 2026-10-02 |
 | [UI Frameworks Engineer, Swift Platform Experience](https://jobs.apple.com/en-us/details/200685106/ui-frameworks-engineer-swift-platform-experience) | iOS | Mid | Cupertino | 2026-09-22 | 2026-10-02 |
 | [Swift Engineer, Find My](https://jobs.apple.com/en-us/details/200629964/swift-engineer-find-my) | iOS | Mid | Cupertino | 2026-09-17 | 2026-10-02 |
 | [Senior iOS Software Engineer — CloudKit](https://jobs.apple.com/en-us/details/200682986/senior-ios-software-engineer-cloudkit) | iOS | Senior | San Diego | 2026-09-14 | 2026-10-02 |
@@ -423,7 +422,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
