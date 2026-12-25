@@ -8,7 +8,7 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-24 23:18:35 UTC** · 📌 **208** open mobile jobs
+> 🕐 Last updated: **2026-12-25 07:00:42 UTC** · 📌 **208** open mobile jobs
 > · 🆕 = added in the last 7 days
 
 > 📊 By platform: **89** iOS · **69** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
@@ -224,7 +224,7 @@ tech companies, scraped directly from each company's careers API every
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
 | [Senior Software Engineer, Native Mobile](https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053) 🆕 | Mobile | Senior | Remote - Brazil | 2026-12-22 | 2026-12-22 |
-| [Staff Software Engineer, Native Mobile (iOS/Android)](https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303) 🆕 | iOS & Android | Staff+ | Remote - USA | 2026-12-16 | 2026-12-17 |
+| [Staff Software Engineer, Native Mobile (iOS/Android)](https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303) | iOS & Android | Staff+ | Remote - USA | 2026-12-16 | 2026-12-17 |
 | [Senior Software Engineer, Native Mobile - International](https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028) | Mobile | Senior | Remote - Singapore | 2026-11-19 | 2026-11-19 |
 | [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8356850?gh_jid=8356850) | Mobile | Staff+ | Remote - USA | 2026-11-06 | 2026-11-06 |
 | [Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)](https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446) | Mobile | Staff+ | Remote - Canada | 2026-11-06 | 2026-11-06 |
@@ -292,7 +292,7 @@ tech companies, scraped directly from each company's careers API every
 |---|---|---|---|---|---|
 | [Engineering Manager, YouTube Media Engine (Mobile)](https://www.google.com/about/careers/applications/jobs/results/90400649136480966) 🆕 | Mobile | Manager | Mountain View, CA, USA | 2026-12-22 | 2026-12-22 |
 | [Staff Software Engineer, Mobile (Android), Photos Backup Ecosystems Integrations](https://www.google.com/about/careers/applications/jobs/results/134946709900796614) 🆕 | Android | Staff+ | Mountain View, CA, USA | 2026-12-18 | 2026-12-18 |
-| [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/81916439459439302) 🆕 | Android | Manager | Mountain View, CA, USA | 2026-12-17 | 2026-12-17 |
+| [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/81916439459439302) | Android | Manager | Mountain View, CA, USA | 2026-12-17 | 2026-12-17 |
 | [Senior Software Engineer, Android Formal Verification](https://www.google.com/about/careers/applications/jobs/results/108949809729020614) | Android | Senior | Cambridge, MA, USA | 2026-12-11 | 2026-12-11 |
 | [Software Engineer, Business Mobile App, Payments](https://www.google.com/about/careers/applications/jobs/results/122434374950888134) | Mobile | Mid | Singapore | 2026-12-08 | 2026-12-08 |
 | [Software Engineer, Android Laptops and Tablets Camera](https://www.google.com/about/careers/applications/jobs/results/82694374000861894) | Android | Mid | New Taipei, Banqiao District, New Taipei City, Taiwan | 2026-11-30 | 2026-12-01 |
@@ -420,7 +420,7 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
