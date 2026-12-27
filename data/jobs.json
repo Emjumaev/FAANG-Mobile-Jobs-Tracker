@@ -6519,6 +6519,21 @@
       "title": "Senior iOS Engineer",
       "url": "https://instacart.careers/job/?gh_jid=8386574"
     },
+    "intel:JR0289181": {
+      "active": true,
+      "category": "Android",
+      "company": "Intel",
+      "external_id": "JR0289181",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "level": "Mid",
+      "locations": [
+        "India, Bangalore"
+      ],
+      "posted": null,
+      "title": "Android HAL Camera Domain Engineer",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Android-HAL-Camera-Domain-Engineer_JR0289181"
+    },
     "lyft:8743513002": {
       "active": true,
       "category": "Android",
@@ -9781,5 +9796,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-27T14:00:52Z"
+  "updated_at": "2026-12-27T22:43:50Z"
 }

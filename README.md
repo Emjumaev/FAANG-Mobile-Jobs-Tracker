@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-27 14:00:52 UTC** · 📌 **208** open mobile jobs
+> 🕐 Last updated: **2026-12-27 22:43:50 UTC** · 📌 **209** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **89** iOS · **69** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
-> · By level: 4 Intern · 1 Entry · 97 Mid · 57 Senior · 36 Staff+ · 13 Manager
+> 📊 By platform: **89** iOS · **70** Android · **4** iOS & Android · **1** Cross-platform · **45** Mobile
+> · By level: 4 Intern · 1 Entry · 98 Mid · 57 Senior · 36 Staff+ · 13 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -43,7 +43,7 @@ tech companies, scraped directly from each company's careers API every
 | GitHub | — |
 | [Google](#google) | 14 |
 | Instacart | — |
-| Intel | — |
+| [Intel](#intel) | 1 |
 | [Lyft](#lyft) | 5 |
 | [Meta](#meta) | 15 |
 | Microsoft | — |
@@ -304,6 +304,12 @@ tech companies, scraped directly from each company's careers API every
 | [Staff Software Engineer, Mobile and On-Device Agentic AI, XR](https://www.google.com/about/careers/applications/jobs/results/79215657723273926) | Mobile | Staff+ | San Francisco, CA, USA; San Jose, CA, USA | 2026-11-10 | 2026-11-10 |
 | [Senior Software Engineer, iOS, Google Photos](https://www.google.com/about/careers/applications/jobs/results/136190139708646086) | iOS | Senior | Sydney NSW, Australia | 2026-10-16 | 2026-10-16 |
 | [Mobile Software Engineer, Multiplatform, Early Careers](https://www.google.com/about/careers/applications/jobs/results/123365080841495238) | Mobile | Entry | Mexico City, CDMX, Mexico | 2025-12-17 | 2026-10-02 |
+
+## Intel
+
+| Role | Platform | Level | Location | Posted | First seen |
+|---|---|---|---|---|---|
+| [Android HAL Camera Domain Engineer](https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/Android-HAL-Camera-Domain-Engineer_JR0289181) 🆕 | Android | Mid | India, Bangalore | — | 2026-12-27 |
 
 ## Lyft
 
