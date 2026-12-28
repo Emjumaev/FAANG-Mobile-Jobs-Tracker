@@ -22,7 +22,7 @@
       "company": "Adobe",
       "external_id": "R170167",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-28",
       "level": "Manager",
       "locations": [
         "Remote California"
@@ -48,8 +48,9 @@
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/New-York/Software-Development-Engineer_R170344"
     },
     "adobe:R170605": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2026-12-28",
       "company": "Adobe",
       "external_id": "R170605",
       "first_seen": "2026-10-02",
@@ -68,14 +69,29 @@
       "company": "Adobe",
       "external_id": "R173239",
       "first_seen": "2026-10-27",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-28",
       "level": "Manager",
       "locations": [
         "San Jose"
       ],
-      "posted": "2026-11-25",
+      "posted": "2026-12-15",
       "title": "Mobile Engineering Manager - Adobe Scan",
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Mobile-Engineering-Manager---Adobe-Scan_R173239"
+    },
+    "adyen:7972410": {
+      "active": true,
+      "category": "Android",
+      "company": "Adyen",
+      "external_id": "7972410",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "level": "Mid",
+      "locations": [
+        "Amsterdam"
+      ],
+      "posted": "2026-06-10",
+      "title": "Android Engineer: SME",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/7972410"
     },
     "adyen:8098671": {
       "active": false,
@@ -3969,8 +3985,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/100577550790468294"
     },
     "google:100581706976633542": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-28",
       "company": "Google",
       "external_id": "100581706976633542",
       "first_seen": "2026-11-25",
@@ -5766,8 +5783,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/77247651363332806"
     },
     "google:77415546735207110": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-28",
       "company": "Google",
       "external_id": "77415546735207110",
       "first_seen": "2026-11-25",
@@ -5847,8 +5865,9 @@
       "url": "https://www.google.com/about/careers/applications/jobs/results/79055769244181190"
     },
     "google:79215657723273926": {
-      "active": true,
+      "active": false,
       "category": "Mobile",
+      "closed": "2026-12-28",
       "company": "Google",
       "external_id": "79215657723273926",
       "first_seen": "2026-11-10",
@@ -6164,6 +6183,21 @@
       "posted": "2026-09-03",
       "title": "Software Engineer III, Mobile, Android",
       "url": "https://www.google.com/about/careers/applications/jobs/results/87534245139882694"
+    },
+    "google:88812318690812614": {
+      "active": true,
+      "category": "Android",
+      "company": "Google",
+      "external_id": "88812318690812614",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "level": "Senior",
+      "locations": [
+        "Singapore"
+      ],
+      "posted": "2026-12-28",
+      "title": "Senior Software Engineer, Android Trust",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/88812318690812614"
     },
     "google:89540421947925190": {
       "active": false,
@@ -6735,7 +6769,6 @@
       "last_seen": "2026-12-28",
       "level": "Mid",
       "locations": [
-        "Bellevue, WA",
         "Menlo Park, CA",
         "New York, NY",
         "Remote, US",
@@ -6823,6 +6856,21 @@
       "title": "Software Engineer, iOS",
       "url": "https://www.metacareers.com/jobs/1633165088206590"
     },
+    "meta:1699326024937141": {
+      "active": true,
+      "category": "iOS",
+      "company": "Meta",
+      "external_id": "1699326024937141",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "level": "Mid",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "posted": null,
+      "title": "Software Engineer, iOS",
+      "url": "https://www.metacareers.com/jobs/1699326024937141"
+    },
     "meta:1707885460952119": {
       "active": false,
       "category": "Android",
@@ -6884,8 +6932,9 @@
       "url": "https://www.metacareers.com/jobs/1805871593942690"
     },
     "meta:1812755293205458": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-28",
       "company": "Meta",
       "external_id": "1812755293205458",
       "first_seen": "2026-12-15",
@@ -8502,8 +8551,9 @@
       "url": "https://boards.greenhouse.io/robinhood/jobs/8100160?t=gh_src=&gh_jid=8100160"
     },
     "robinhood:8114730": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-28",
       "company": "Robinhood",
       "external_id": "8114730",
       "first_seen": "2026-10-02",
@@ -8882,18 +8932,18 @@
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Software-Engineer--Android-Accessibility_JR360335"
     },
     "salesforce:JR362155": {
-      "active": false,
+      "active": true,
       "category": "iOS",
       "closed": "2026-11-26",
       "company": "Salesforce",
       "external_id": "JR362155",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-11-15",
+      "last_seen": "2026-12-28",
       "level": "Staff+",
       "locations": [
-        "3 Locations"
+        "4 Locations"
       ],
-      "posted": "2026-10-28",
+      "posted": "2026-12-28",
       "title": "Staff iOS Developer Experience Engineer - Slack",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1"
     },
@@ -8908,7 +8958,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9796,5 +9846,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-28T07:25:29Z"
+  "updated_at": "2026-12-28T23:02:30Z"
 }
