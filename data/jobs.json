@@ -79,8 +79,9 @@
       "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Mobile-Engineering-Manager---Adobe-Scan_R173239"
     },
     "adyen:7972410": {
-      "active": true,
+      "active": false,
       "category": "Android",
+      "closed": "2026-12-29",
       "company": "Adyen",
       "external_id": "7972410",
       "first_seen": "2026-12-28",
@@ -3350,8 +3351,9 @@
       "url": "https://www.coupang.jobs/en/jobs/?gh_jid=8194393"
     },
     "coupang:8203471": {
-      "active": true,
+      "active": false,
       "category": "Mobile",
+      "closed": "2026-12-29",
       "company": "Coupang",
       "external_id": "8203471",
       "first_seen": "2026-10-02",
@@ -4546,6 +4548,21 @@
       "posted": "2026-09-30",
       "title": "Senior Software Engineer, Connectivity, Android microXR",
       "url": "https://www.google.com/about/careers/applications/jobs/results/116724632811119302"
+    },
+    "google:117506926475911878": {
+      "active": true,
+      "category": "Mobile",
+      "company": "Google",
+      "external_id": "117506926475911878",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "level": "Staff+",
+      "locations": [
+        "Krak\u00f3w, Poland"
+      ],
+      "posted": "2026-12-29",
+      "title": "Mobile Technical Lead, RCS For Business",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/117506926475911878"
     },
     "google:118582644253303494": {
       "active": false,
@@ -8552,13 +8569,13 @@
       "url": "https://boards.greenhouse.io/robinhood/jobs/8100160?t=gh_src=&gh_jid=8100160"
     },
     "robinhood:8114730": {
-      "active": false,
+      "active": true,
       "category": "Android",
       "closed": "2026-12-28",
       "company": "Robinhood",
       "external_id": "8114730",
       "first_seen": "2026-10-02",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "level": "Staff+",
       "locations": [
         "Menlo Park, CA"
@@ -8944,7 +8961,7 @@
       "locations": [
         "4 Locations"
       ],
-      "posted": "2026-12-29",
+      "posted": "2026-12-28",
       "title": "Staff iOS Developer Experience Engineer - Slack",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1"
     },
@@ -8959,7 +8976,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9847,5 +9864,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2026-12-29T07:43:31Z"
+  "updated_at": "2026-12-29T20:30:38Z"
 }
