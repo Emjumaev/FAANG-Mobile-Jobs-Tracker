@@ -8,11 +8,11 @@ tech companies, scraped directly from each company's careers API every
 
 🌐 **Check out the web version of the project: [emjumaev.github.io/FAANG-Mobile-Jobs-Tracker](https://emjumaev.github.io/FAANG-Mobile-Jobs-Tracker/)**
 
-> 🕐 Last updated: **2026-12-31 07:20:33 UTC** · 📌 **204** open mobile jobs
+> 🕐 Last updated: **2026-12-31 20:15:27 UTC** · 📌 **205** open mobile jobs
 > · 🆕 = added in the last 7 days
 
-> 📊 By platform: **89** iOS · **66** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
-> · By level: 4 Intern · 1 Entry · 97 Mid · 55 Senior · 35 Staff+ · 12 Manager
+> 📊 By platform: **89** iOS · **67** Android · **4** iOS & Android · **1** Cross-platform · **44** Mobile
+> · By level: 4 Intern · 1 Entry · 99 Mid · 55 Senior · 35 Staff+ · 11 Manager
 
 ⭐ Star this repo to keep an eye on new openings — or watch *Releases/Activity* for commits titled “new mobile job(s)”.
 
@@ -41,11 +41,11 @@ tech companies, scraped directly from each company's careers API every
 | [Epic Games](#epic-games) | 4 |
 | Figma | — |
 | GitHub | — |
-| [Google](#google) | 11 |
+| [Google](#google) | 10 |
 | Instacart | — |
 | [Intel](#intel) | 1 |
 | [Lyft](#lyft) | 5 |
-| [Meta](#meta) | 15 |
+| [Meta](#meta) | 17 |
 | Microsoft | — |
 | MongoDB | — |
 | [Monzo](#monzo) | 2 |
@@ -291,7 +291,6 @@ tech companies, scraped directly from each company's careers API every
 | [Senior Software Engineer, Android Trust](https://www.google.com/about/careers/applications/jobs/results/88812318690812614) 🆕 | Android | Senior | Singapore | 2026-12-28 | 2026-12-28 |
 | [Engineering Manager, YouTube Media Engine (Mobile)](https://www.google.com/about/careers/applications/jobs/results/90400649136480966) | Mobile | Manager | Mountain View, CA, USA | 2026-12-22 | 2026-12-22 |
 | [Staff Software Engineer, Mobile (Android), Photos Backup Ecosystems Integrations](https://www.google.com/about/careers/applications/jobs/results/134946709900796614) | Android | Staff+ | Mountain View, CA, USA | 2026-12-18 | 2026-12-18 |
-| [Director, Engineering, Android Platform Programming Languages and Networking](https://www.google.com/about/careers/applications/jobs/results/81916439459439302) | Android | Manager | Mountain View, CA, USA | 2026-12-17 | 2026-12-17 |
 | [Software Engineer, Business Mobile App, Payments](https://www.google.com/about/careers/applications/jobs/results/122434374950888134) | Mobile | Mid | Singapore | 2026-12-08 | 2026-12-08 |
 | [Software Engineer lll, Android Velocity and Quality AI Agents](https://www.google.com/about/careers/applications/jobs/results/106571399648158406) | Android | Mid | Singapore | 2026-11-27 | 2026-11-27 |
 | [Staff Software Engineer, YouTube, Mobile Frameworks](https://www.google.com/about/careers/applications/jobs/results/95639625548079814) | Mobile | Staff+ | San Bruno, CA, USA | 2026-11-24 | 2026-11-24 |
@@ -319,6 +318,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
+| [Software Engineer, Android](https://www.metacareers.com/jobs/1038090659364881) 🆕 | Android | Mid | Menlo Park, CA | — | 2026-12-31 |
+| [Software Engineer (Android)](https://www.metacareers.com/jobs/3034787196888006) 🆕 | Android | Mid | Menlo Park, CA; Remote, US | — | 2026-12-31 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/1699326024937141) 🆕 | iOS | Mid | San Francisco, CA | — | 2026-12-28 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/1431630225750624) | iOS | Mid | Menlo Park, CA | — | 2026-12-23 |
 | [Software Engineer, iOS](https://www.metacareers.com/jobs/1633165088206590) | iOS | Mid | Menlo Park, CA; Remote, US | — | 2026-12-22 |
@@ -420,8 +421,8 @@ tech companies, scraped directly from each company's careers API every
 
 | Role | Platform | Level | Location | Posted | First seen |
 |---|---|---|---|---|---|
-| [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | iOS | Staff+ | 4 Locations | 2026-12-29 | 2026-10-02 |
-| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-04 | 2026-11-26 |
+| [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | iOS | Staff+ | 4 Locations | 2026-12-28 | 2026-10-02 |
+| [Senior Staff Software Engineer, Android](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1) | Android | Staff+ | 3 Locations | 2026-12-03 | 2026-11-26 |
 | [Senior Staff Prototyping Engineer, iOS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco-Metro---Remote/Senior-Staff-Prototyping-Engineer--iOS_JR360080-1) | iOS | Staff+ | 5 Locations | 2026-11-13 | 2026-10-02 |
 
 ## Snap
