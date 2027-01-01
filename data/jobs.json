@@ -8767,8 +8767,9 @@
       "url": "https://boards.greenhouse.io/robinhood/jobs/8335168?t=gh_src=&gh_jid=8335168"
     },
     "robinhood:8417735": {
-      "active": true,
+      "active": false,
       "category": "iOS",
+      "closed": "2027-01-01",
       "company": "Robinhood",
       "external_id": "8417735",
       "first_seen": "2026-12-02",
@@ -8995,7 +8996,7 @@
       "locations": [
         "4 Locations"
       ],
-      "posted": "2026-12-29",
+      "posted": "2026-12-28",
       "title": "Staff iOS Developer Experience Engineer - Slack",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1"
     },
@@ -9010,7 +9011,7 @@
       "locations": [
         "3 Locations"
       ],
-      "posted": "2026-12-04",
+      "posted": "2026-12-03",
       "title": "Senior Staff Software Engineer, Android",
       "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Senior-Staff-Software-Engineer--Android_JR367800-1"
     },
@@ -9898,5 +9899,5 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8262171"
     }
   },
-  "updated_at": "2027-01-01T07:39:16Z"
+  "updated_at": "2027-01-01T20:31:38Z"
 }
